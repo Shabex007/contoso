@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-08-01T17:40:10+05:30",
+  "issues": [],
+  "dataset": {
+    "customers": 14557,
+    "features": [
+      "recency_days",
+      "frequency",
+      "monetary_value_usd",
+      "average_order_value_usd",
+      "total_profit_usd",
+      "unique_categories"
+    ]
+  },
+  "selected_model": {
+    "k": 4,
+    "silhouette_score": 0.251487,
+    "davies_bouldin_score": 1.26668,
+    "calinski_harabasz_score": 7182.346456
+  },
+  "best_silhouette_candidate": {
+    "k": 2,
+    "silhouette_score": 0.357805
+  },
+  "pca_explained_variance_ratio": [
+    0.6261255736103053,
+    0.1733014273147695
+  ],
+  "k_evaluation": [
+    {
+      "k": 2,
+      "inertia": 52347.98255339878,
+      "silhouette_score": 0.3578049437825489,
+      "davies_bouldin_score": 1.108738073097352,
+      "calinski_harabasz_score": 9729.883693728454,
+      "smallest_cluster": 5068,
+      "largest_cluster": 9489,
+      "smallest_cluster_pct": 34.81
+    },
+    {
+      "k": 3,
+      "inertia": 41092.20533547662,
+      "silhouette_score": 0.26323326901030997,
+      "davies_bouldin_score": 1.2743775571952451,
+      "calinski_harabasz_score": 8190.3756700922495,
+      "smallest_cluster": 2166,
+      "largest_cluster": 6264,
+      "smallest_cluster_pct": 14.88
+    },
+    {
+      "k": 4,
+      "inertia": 35210.3245245222,
+      "silhouette_score": 0.2514869737547136,
+      "davies_bouldin_score": 1.2666803839720646,
+      "calinski_harabasz_score": 7182.346455913534,
+      "smallest_cluster": 2031,
+      "largest_cluster": 4965,
+      "smallest_cluster_pct": 13.95
+    },
+    {
+      "k": 5,
+      "inertia": 30636.312833730215,
+      "silhouette_score": 0.23977141591937987,
+      "davies_bouldin_score": 1.227064836666686,
+      "calinski_harabasz_score": 6733.710072213182,
+      "smallest_cluster": 1010,
+      "largest_cluster": 3678,
+      "smallest_cluster_pct": 6.94
+    },
+    {
+      "k": 6,
+      "inertia": 27460.814303867763,
+      "silhouette_score": 0.22641062698154643,
+      "davies_bouldin_score": 1.2687547257862293,
+      "calinski_harabasz_score": 6346.059095368258,
+      "smallest_cluster": 831,
+      "largest_cluster": 3028,
+      "smallest_cluster_pct": 5.71
+    },
+    {
+      "k": 7,
+      "inertia": 24858.273793397086,
+      "silhouette_score": 0.2471435310672293,
+      "davies_bouldin_score": 1.189462973584663,
+      "calinski_harabasz_score": 6095.533110929696,
+      "smallest_cluster": 945,
+      "largest_cluster": 3080,
+      "smallest_cluster_pct": 6.49
+    },
+    {
+      "k": 8,
+      "inertia": 22805.784779247046,
+      "silhouette_score": 0.23836832190119264,
+      "davies_bouldin_score": 1.1856127009259578,
+      "calinski_harabasz_score": 5881.607753629977,
+      "smallest_cluster": 842,
+      "largest_cluster": 2337,
+      "smallest_cluster_pct": 5.78
+    }
+  ],
+  "segment_profiles": [
+    {
+      "cluster": 0,
+      "segment": "Champions",
+      "customers": 4965,
+      "customer_share_pct": 34.11,
+      "recency_days": 184.01047331319234,
+      "frequency": 3.012688821752266,
+      "monetary_value_usd": 9466.172056394764,
+      "total_profit_usd": 5346.73752265861,
+      "average_order_value_usd": 3471.136559919436,
+      "unique_categories": 4.79154078549849,
+      "online_order_ratio": 0.44669989929506543,
+      "churn_rate_pct": 88.26
+    },
+    {
+      "cluster": 1,
+      "segment": "At Risk",
+      "customers": 3964,
+      "customer_share_pct": 27.23,
+      "recency_days": 287.92028254288596,
+      "frequency": 1.491422805247225,
+      "monetary_value_usd": 2713.991778506559,
+      "total_profit_usd": 1492.6528506559032,
+      "average_order_value_usd": 2093.8855322906156,
+      "unique_categories": 2.5935923309788094,
+      "online_order_ratio": 0.5408887991927346,
+      "churn_rate_pct": 89.86
+    },
+    {
+      "cluster": 3,
+      "segment": "Promising",
+      "customers": 3597,
+      "customer_share_pct": 24.71,
+      "recency_days": 84.85543508479289,
+      "frequency": 1.601612454823464,
+      "monetary_value_usd": 2515.560695023631,
+      "total_profit_usd": 1379.0086850152907,
+      "average_order_value_usd": 1844.174926327495,
+      "unique_categories": 2.6597164303586323,
+      "online_order_ratio": 0.5470295246038365,
+      "churn_rate_pct": 88.74
+    },
+    {
+      "cluster": 2,
+      "segment": "Low Engagement",
+      "customers": 2031,
+      "customer_share_pct": 13.95,
+      "recency_days": 200.16838995568685,
+      "frequency": 1.1442639094042344,
+      "monetary_value_usd": 227.7799261447563,
+      "total_profit_usd": 116.96104382077795,
+      "average_order_value_usd": 208.16259478089611,
+      "unique_categories": 1.4022648941408173,
+      "online_order_ratio": 0.6017560807483998,
+      "churn_rate_pct": 91.09
+    }
+  ],
+  "artifacts": {
+    "customer_segments": "reports/phase_4/customer_segments.csv",
+    "segment_profiles": "reports/phase_4/segment_profiles.csv",
+    "k_evaluation": "reports/phase_4/k_evaluation.csv",
+    "eda_summary": "reports/phase_4/eda_summary.csv",
+    "model": "models/customer_segmentation.joblib",
+    "figures": [
+      "reports/phase_4/figures/01_churn_distribution.png",
+      "reports/phase_4/figures/02_monetary_distribution.png",
+      "reports/phase_4/figures/03_recency_frequency.png",
+      "reports/phase_4/figures/04_k_selection.png",
+      "reports/phase_4/figures/05_segment_sizes.png",
+      "reports/phase_4/figures/06_segment_pca.png",
+      "reports/phase_4/figures/07_segment_profiles.png"
+    ]
+  }
+}

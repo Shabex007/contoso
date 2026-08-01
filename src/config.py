@@ -24,11 +24,15 @@ REPORTS_DIR = BASE_DIR / "reports"
 PHASE_1_REPORTS_DIR = REPORTS_DIR / "phase_1"
 PHASE_2_REPORTS_DIR = REPORTS_DIR / "phase_2"
 PHASE_3_REPORTS_DIR = REPORTS_DIR / "phase_3"
+PHASE_4_REPORTS_DIR = REPORTS_DIR / "phase_4"
+MODELS_DIR = BASE_DIR / "models"
 
 for directory in (
     REPORTS_DIR,
     PHASE_1_REPORTS_DIR,
     PHASE_2_REPORTS_DIR,
     PHASE_3_REPORTS_DIR,
+    PHASE_4_REPORTS_DIR,
+    MODELS_DIR,
 ):
     directory.mkdir(parents=True, exist_ok=True)

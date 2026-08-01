@@ -1,53 +1,36 @@
-# Environment variables and secrets
+# Environment and secrets
 .env
-.env.*
 !.env.example
 
-# Python virtual environments
+# Python environments and cache
 .venv/
 venv/
-env/
-
-# Python cache and build artifacts
 __pycache__/
 *.py[cod]
-*$py.class
-build/
-dist/
-*.egg-info/
-
-# Test and coverage artifacts
 .pytest_cache/
-.coverage
-htmlcov/
+.mypy_cache/
+.ruff_cache/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# IDE and editor settings
+# IDE and operating system
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Operating-system files
 .DS_Store
 Thumbs.db
 
 # Logs and temporary files
 *.log
 *.tmp
-~$*
+*.temp
 
-# Local database dumps and large raw data
+# Local database dumps and raw data
 *.dump
 *.backup
 *.bak
+*.sql.gz
 data/raw/
 
-# Generated model artifacts (enable tracking selectively later)
-models/*.joblib
-models/*.pkl
-
-# Streamlit secrets
+# Dashboard secrets
 .streamlit/secrets.toml
