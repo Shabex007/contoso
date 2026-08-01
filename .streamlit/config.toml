@@ -1,0 +1,8 @@
+[theme]
+primaryColor = "#0E64D1"
+base = "dark"
+font = "sans serif"
+
+[server]
+headless = true
+runOnSave = true

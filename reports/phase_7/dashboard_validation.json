@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-08-01T18:38:17+05:30",
+  "issues": [],
+  "dashboard_pages": 5,
+  "curated_customers": 14557,
+  "unique_customers": 14557,
+  "segments": 4,
+  "priority_tiers": [
+    "Critical",
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "required_files_checked": 13
+}
