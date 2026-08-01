@@ -1,0 +1,207 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-08-01T11:01:11+05:30",
+  "database_version": "PostgreSQL 18.3 on x86_64-windows, compiled by msvc-19.44.35225, 64-bit",
+  "issues": [],
+  "results": {
+    "table_row_counts": [
+      {
+        "table_name": "currencyexchange",
+        "row_count": 91325
+      },
+      {
+        "table_name": "customer",
+        "row_count": 104990
+      },
+      {
+        "table_name": "date",
+        "row_count": 3653
+      },
+      {
+        "table_name": "product",
+        "row_count": 2517
+      },
+      {
+        "table_name": "sales",
+        "row_count": 199873
+      },
+      {
+        "table_name": "store",
+        "row_count": 74
+      }
+    ],
+    "sales_date_coverage": [
+      {
+        "first_order_date": "2015-01-01",
+        "last_order_date": "2024-04-20",
+        "total_orders": 83130,
+        "total_order_lines": 199873,
+        "purchasing_customers": 49487
+      }
+    ],
+    "foreign_key_orphans": [
+      {
+        "dimension": "store",
+        "orphan_rows": 0
+      },
+      {
+        "dimension": "product",
+        "orphan_rows": 0
+      },
+      {
+        "dimension": "delivery_date",
+        "orphan_rows": 0
+      },
+      {
+        "dimension": "order_date",
+        "orphan_rows": 0
+      },
+      {
+        "dimension": "customer",
+        "orphan_rows": 0
+      }
+    ],
+    "sales_quality": [
+      {
+        "non_positive_quantity": 0,
+        "negative_unitprice": 0,
+        "negative_netprice": 0,
+        "negative_unitcost": 0,
+        "non_positive_exchangerate": 0,
+        "delivery_before_order": 0,
+        "netprice_above_unitprice": 0,
+        "loss_making_lines": 0
+      }
+    ],
+    "channel_summary": [
+      {
+        "channel": "Online",
+        "orders": 32482,
+        "customers": 25914,
+        "order_lines": 78305,
+        "revenue": 75125581.51
+      },
+      {
+        "channel": "Physical",
+        "orders": 50648,
+        "customers": 36358,
+        "order_lines": 121568,
+        "revenue": 128598284.25
+      }
+    ],
+    "currency_summary": [
+      {
+        "currencycode": "USD",
+        "sales_rows": 104698,
+        "min_exchange_rate": 1.0,
+        "max_exchange_rate": 1.0
+      },
+      {
+        "currencycode": "EUR",
+        "sales_rows": 41766,
+        "min_exchange_rate": 0.80045,
+        "max_exchange_rate": 1.04548
+      },
+      {
+        "currencycode": "CAD",
+        "sales_rows": 20892,
+        "min_exchange_rate": 1.15831,
+        "max_exchange_rate": 1.45217
+      },
+      {
+        "currencycode": "GBP",
+        "sales_rows": 20598,
+        "min_exchange_rate": 0.62846,
+        "max_exchange_rate": 0.94373
+      },
+      {
+        "currencycode": "AUD",
+        "sales_rows": 11919,
+        "min_exchange_rate": 1.22568,
+        "max_exchange_rate": 1.70225
+      }
+    ],
+    "yearly_summary": [
+      {
+        "year": 2015,
+        "orders": 2874,
+        "customers": 2825,
+        "units": 21591,
+        "revenue": 7563503.82,
+        "profit": 4256686.88
+      },
+      {
+        "year": 2016,
+        "orders": 3604,
+        "customers": 3523,
+        "units": 26869,
+        "revenue": 10492835.12,
+        "profit": 5865014.64
+      },
+      {
+        "year": 2017,
+        "orders": 4539,
+        "customers": 4391,
+        "units": 33903,
+        "revenue": 13356053.53,
+        "profit": 7478723.25
+      },
+      {
+        "year": 2018,
+        "orders": 9263,
+        "customers": 8641,
+        "units": 69587,
+        "revenue": 24936035.91,
+        "profit": 13911033.64
+      },
+      {
+        "year": 2019,
+        "orders": 11162,
+        "customers": 10251,
+        "units": 85066,
+        "revenue": 31509449.64,
+        "profit": 17607499.75
+      },
+      {
+        "year": 2020,
+        "orders": 4806,
+        "customers": 4656,
+        "units": 35234,
+        "revenue": 11066206.89,
+        "profit": 6190642.78
+      },
+      {
+        "year": 2021,
+        "orders": 8252,
+        "customers": 7754,
+        "units": 62108,
+        "revenue": 21410720.5,
+        "profit": 12000519.73
+      },
+      {
+        "year": 2022,
+        "orders": 18895,
+        "customers": 16388,
+        "units": 143836,
+        "revenue": 43426103.98,
+        "profit": 24248814.38
+      },
+      {
+        "year": 2023,
+        "orders": 15503,
+        "customers": 13746,
+        "units": 118173,
+        "revenue": 31871231.12,
+        "profit": 17871928.22
+      },
+      {
+        "year": 2024,
+        "orders": 4232,
+        "customers": 4097,
+        "units": 32003,
+        "revenue": 8091725.24,
+        "profit": 4526735.48
+      }
+    ]
+  }
+}
