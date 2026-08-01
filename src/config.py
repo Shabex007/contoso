@@ -23,6 +23,12 @@ SQL_DIR = BASE_DIR / "sql"
 REPORTS_DIR = BASE_DIR / "reports"
 PHASE_1_REPORTS_DIR = REPORTS_DIR / "phase_1"
 PHASE_2_REPORTS_DIR = REPORTS_DIR / "phase_2"
+PHASE_3_REPORTS_DIR = REPORTS_DIR / "phase_3"
 
-for directory in (REPORTS_DIR, PHASE_1_REPORTS_DIR, PHASE_2_REPORTS_DIR):
+for directory in (
+    REPORTS_DIR,
+    PHASE_1_REPORTS_DIR,
+    PHASE_2_REPORTS_DIR,
+    PHASE_3_REPORTS_DIR,
+):
     directory.mkdir(parents=True, exist_ok=True)

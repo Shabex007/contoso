@@ -1,0 +1,330 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-08-01T12:17:27+05:30",
+  "database_version": "PostgreSQL 18.3 on x86_64-windows, compiled by msvc-19.44.35225, 64-bit",
+  "window": {
+    "data_end_date": "2024-04-20",
+    "eligibility_start_date": "2022-10-21",
+    "feature_end_date": "2023-10-20",
+    "outcome_start_date": "2023-10-21",
+    "outcome_end_date": "2024-04-20"
+  },
+  "issues": [],
+  "metrics": {
+    "rows": 14557,
+    "columns": 27,
+    "unique_customers": 14557,
+    "duplicate_customers": 0,
+    "invalid_target_values": 0,
+    "churn_rate": 0.892079,
+    "target_distribution": {
+      "0": 1571,
+      "1": 12986
+    },
+    "missing_values": {
+      "average_days_between_orders": 5824
+    },
+    "negative_value_counts": {
+      "recency_days": 0,
+      "frequency": 0,
+      "monetary_value_usd": 0,
+      "total_profit_usd": 0,
+      "average_order_value_usd": 0,
+      "total_units": 0,
+      "unique_products": 0,
+      "unique_categories": 0,
+      "unique_brands": 0,
+      "customer_tenure_days": 0,
+      "average_delivery_days": 0,
+      "average_discount_pct": 0,
+      "online_order_ratio": 0,
+      "physical_order_ratio": 0,
+      "outcome_orders": 0,
+      "outcome_revenue_usd": 0
+    },
+    "ratio_violations": {
+      "online_order_ratio": 0,
+      "physical_order_ratio": 0
+    }
+  },
+  "target_distribution": [
+    {
+      "churned": 0,
+      "customers": 1571,
+      "label": "Returned",
+      "share_pct": 10.79
+    },
+    {
+      "churned": 1,
+      "customers": 12986,
+      "label": "Churned",
+      "share_pct": 89.21
+    }
+  ],
+  "feature_summary": [
+    {
+      "feature": "customerkey",
+      "count": 14557.0,
+      "mean": 1098322.7046094663,
+      "std": 623238.9873088364,
+      "min": 180.0,
+      "25%": 509727.0,
+      "50%": 1186212.0,
+      "75%": 1654646.0,
+      "95%": 2007307.0,
+      "max": 2099743.0
+    },
+    {
+      "feature": "age",
+      "count": 14557.0,
+      "mean": 51.90787937074947,
+      "std": 19.347872407138,
+      "min": 19.0,
+      "25%": 35.0,
+      "50%": 52.0,
+      "75%": 69.0,
+      "95%": 82.0,
+      "max": 85.0
+    },
+    {
+      "feature": "recency_days",
+      "count": 14557.0,
+      "mean": 190.05942158411762,
+      "std": 108.4902234272871,
+      "min": 0.0,
+      "25%": 97.0,
+      "50%": 209.0,
+      "75%": 287.0,
+      "95%": 348.0,
+      "max": 364.0
+    },
+    {
+      "feature": "frequency",
+      "count": 14557.0,
+      "mean": 1.9890774197980352,
+      "std": 1.075127353338381,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "95%": 4.0,
+      "max": 10.0
+    },
+    {
+      "feature": "monetary_value_usd",
+      "count": 14557.0,
+      "mean": 4621.068937281033,
+      "std": 5404.940991418829,
+      "min": 2.24,
+      "25%": 1070.81,
+      "50%": 2833.35,
+      "75%": 6168.67,
+      "95%": 15191.503999999999,
+      "max": 65431.98
+    },
+    {
+      "feature": "total_profit_usd",
+      "count": 14557.0,
+      "mean": 2587.158742872845,
+      "std": 3199.3191747540377,
+      "min": 1.1,
+      "25%": 559.18,
+      "50%": 1513.3,
+      "75%": 3390.07,
+      "95%": 8750.221999999996,
+      "max": 40472.29
+    },
+    {
+      "feature": "profit_margin_pct",
+      "count": 14557.0,
+      "mean": 53.84717318128735,
+      "std": 5.853740235455333,
+      "min": 40.67,
+      "25%": 49.22,
+      "50%": 53.14,
+      "75%": 58.19,
+      "95%": 64.32,
+      "max": 66.89
+    },
+    {
+      "feature": "average_order_value_usd",
+      "count": 14557.0,
+      "mean": 2238.8287909596756,
+      "std": 2370.7777678232565,
+      "min": 2.24,
+      "25%": 711.19,
+      "50%": 1572.33,
+      "75%": 2945.69,
+      "95%": 6605.581999999994,
+      "max": 29113.69
+    },
+    {
+      "feature": "total_units",
+      "count": 14557.0,
+      "mean": 15.127842275194064,
+      "std": 11.690173053639356,
+      "min": 1.0,
+      "25%": 6.0,
+      "50%": 12.0,
+      "75%": 21.0,
+      "95%": 38.0,
+      "max": 106.0
+    },
+    {
+      "feature": "average_units_per_order",
+      "count": 14557.0,
+      "mean": 7.618939341897368,
+      "std": 4.744109712007695,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 7.0,
+      "75%": 10.0,
+      "95%": 16.5,
+      "max": 43.0
+    },
+    {
+      "feature": "unique_products",
+      "count": 14557.0,
+      "mean": 4.794875317716563,
+      "std": 3.334777418355535,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 4.0,
+      "75%": 7.0,
+      "95%": 11.0,
+      "max": 30.0
+    },
+    {
+      "feature": "unique_categories",
+      "count": 14557.0,
+      "mean": 3.193377756405853,
+      "std": 1.6159210965769855,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "95%": 6.0,
+      "max": 8.0
+    },
+    {
+      "feature": "unique_brands",
+      "count": 14557.0,
+      "mean": 3.4377275537542076,
+      "std": 1.8678297916283797,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 5.0,
+      "95%": 7.0,
+      "max": 12.0
+    },
+    {
+      "feature": "customer_tenure_days",
+      "count": 14557.0,
+      "mean": 960.6383870302947,
+      "std": 898.1248822403787,
+      "min": 0.0,
+      "25%": 245.0,
+      "50%": 496.0,
+      "75%": 1723.0,
+      "95%": 2738.0,
+      "max": 3214.0
+    },
+    {
+      "feature": "average_days_between_orders",
+      "count": 8733.0,
+      "mean": 881.0689133173022,
+      "std": 670.8430483597592,
+      "min": 0.0,
+      "25%": 357.0,
+      "50%": 706.5,
+      "75%": 1293.0,
+      "95%": 2266.0,
+      "max": 3174.0
+    },
+    {
+      "feature": "average_delivery_days",
+      "count": 14557.0,
+      "mean": 1.572100020608642,
+      "std": 1.474346406963213,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.33,
+      "75%": 2.5,
+      "95%": 4.0,
+      "max": 10.0
+    },
+    {
+      "feature": "average_discount_pct",
+      "count": 14557.0,
+      "mean": 5.896387305076595,
+      "std": 3.298467651885353,
+      "min": 0.0,
+      "25%": 3.67,
+      "50%": 6.0,
+      "75%": 8.0,
+      "95%": 11.5,
+      "max": 14.0
+    },
+    {
+      "feature": "online_order_ratio",
+      "count": 14557.0,
+      "mean": 0.5187730988527857,
+      "std": 0.3981735383777999,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.5,
+      "75%": 1.0,
+      "95%": 1.0,
+      "max": 1.0
+    },
+    {
+      "feature": "physical_order_ratio",
+      "count": 14557.0,
+      "mean": 0.48122690114721434,
+      "std": 0.3981735383777999,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.5,
+      "75%": 1.0,
+      "95%": 1.0,
+      "max": 1.0
+    },
+    {
+      "feature": "outcome_orders",
+      "count": 14557.0,
+      "mean": 0.1149275262760184,
+      "std": 0.34101410365034185,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "95%": 1.0,
+      "max": 4.0
+    },
+    {
+      "feature": "outcome_revenue_usd",
+      "count": 14557.0,
+      "mean": 215.186373565982,
+      "std": 1065.5726746320158,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "95%": 1227.6359999999993,
+      "max": 25283.47
+    },
+    {
+      "feature": "churned",
+      "count": 14557.0,
+      "mean": 0.8920794119667514,
+      "std": 0.310290748711431,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "95%": 1.0,
+      "max": 1.0
+    }
+  ]
+}
