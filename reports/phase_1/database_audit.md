@@ -1,7 +1,7 @@
 # Phase 1 — Database Audit
 
 **Status:** PASS
-**Generated:** 2026-08-01T11:32:34+05:30
+**Generated:** 2026-08-01T11:59:57+05:30
 **Database:** `PostgreSQL 18.3 on x86_64-windows, compiled by msvc-19.44.35225, 64-bit`
 
 ## Findings requiring review
@@ -24,6 +24,17 @@
 | first_order_date   | last_order_date   |   total_orders |   total_order_lines |   purchasing_customers |
 |:-------------------|:------------------|---------------:|--------------------:|-----------------------:|
 | 2015-01-01         | 2024-04-20        |          83130 |              199873 |                  49487 |
+
+## Primary Key Duplicates
+
+| table_name       |   duplicate_groups |
+|:-----------------|-------------------:|
+| currencyexchange |                  0 |
+| customer         |                  0 |
+| date             |                  0 |
+| product          |                  0 |
+| sales            |                  0 |
+| store            |                  0 |
 
 ## Foreign Key Orphans
 

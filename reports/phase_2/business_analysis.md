@@ -1,6 +1,6 @@
 # Phase 2 — Business Analysis
 
-**Generated:** 2026-08-01T11:32:49+05:30
+**Generated:** 2026-08-01T12:00:00+05:30
 **Database:** `PostgreSQL 18.3 on x86_64-windows, compiled by msvc-19.44.35225, 64-bit`
 
 **Currency convention:** All monetary values are converted to USD using `local amount / exchangerate`.
@@ -202,6 +202,82 @@
 |          437 | Adventure Works Desktop PC1.80 ED182 White  | Adventure Works      | Computers    |      419 |    1360 |   1.0507e+06  | 483326           |               46    |
 |          445 | WWI Desktop PC2.30 M2300 Black              | Wide World Importers | Computers    |      375 |    1177 |   1.03121e+06 | 531283           |               51.52 |
 |          439 | WWI Desktop PC2.30 M2300 Brown              | Wide World Importers | Computers    |      390 |    1226 |   1.02544e+06 | 524005           |               51.1  |
+
+## Physical Store Performance
+
+|   storekey | store_name                                 | country        | state                        |   squaremeters |   orders |   customers |      revenue_usd |       profit_usd |   revenue_per_square_meter_usd |
+|-----------:|:-------------------------------------------|:---------------|:-----------------------------|---------------:|---------:|------------:|-----------------:|-----------------:|-------------------------------:|
+|        500 | Contoso Store Kansas                       | United States  | Kansas                       |           2000 |     1372 |        1241 |      3.57239e+06 |      2.00932e+06 |                        1786.19 |
+|        610 | Contoso Store South Carolina               | United States  | South Carolina               |           2000 |     1385 |        1287 |      3.56529e+06 |      1.9878e+06  |                        1782.65 |
+|        540 | Contoso Store Nebraska                     | United States  | Nebraska                     |           2000 |     1363 |        1261 |      3.53422e+06 |      1.98079e+06 |                        1767.11 |
+|        550 | Contoso Store Nevada                       | United States  | Nevada                       |           2000 |     1290 |        1216 |      3.4577e+06  |      1.94077e+06 |                        1728.85 |
+|        590 | Contoso Store Oregon                       | United States  | Oregon                       |           2000 |     1363 |        1251 |      3.37065e+06 |      1.89402e+06 |                        1685.33 |
+|        440 | Contoso Store Arkansas                     | United States  | Arkansas                     |           2000 |     1360 |        1246 |      3.36862e+06 |      1.87673e+06 |                        1684.31 |
+|        450 | Contoso Store Connecticut                  | United States  | Connecticut                  |           2000 |     1352 |        1258 |      3.28715e+06 |      1.84168e+06 |                        1643.58 |
+|        605 | Contoso Store Rhode Island                 | United States  | Rhode Island                 |           1260 |     1191 |        1141 |      3.18426e+06 |      1.78279e+06 |                        2527.19 |
+|        560 | Contoso Store New Hampshire                | United States  | New Hampshire                |           1260 |     1180 |        1132 |      3.17038e+06 |      1.76894e+06 |                        2516.18 |
+|        390 | Contoso Store Blaenau Gwent                | United Kingdom | Blaenau Gwent                |           2100 |      881 |         838 |      3.14889e+06 |      1.76557e+06 |                        1499.47 |
+|        400 | Contoso Store Dungannon and South Tyrone   | United Kingdom | Dungannon and South Tyrone   |           1300 |      914 |         864 |      3.13136e+06 |      1.75289e+06 |                        2408.74 |
+|        570 | Contoso Store New Mexico                   | United States  | New Mexico                   |           1645 |     1200 |        1138 |      3.12011e+06 |      1.75579e+06 |                        1896.72 |
+|        420 | Contoso Store North Down                   | United Kingdom | North Down                   |           1900 |      917 |         886 |      3.09366e+06 |      1.72078e+06 |                        1628.24 |
+|        670 | Contoso Store Wyoming                      | United States  | Wyoming                      |            840 |     1180 |        1137 |      3.05956e+06 |      1.71218e+06 |                        3642.33 |
+|        480 | Contoso Store Idaho                        | United States  | Idaho                        |           1540 |     1218 |        1139 |      3.04641e+06 |      1.70658e+06 |                        1978.19 |
+|        650 | Contoso Store Washington DC                | United States  | Washington DC                |           1330 |     1211 |        1139 |      3.02819e+06 |      1.68896e+06 |                        2276.83 |
+|        510 | Contoso Store Maine                        | United States  | Maine                        |           1295 |     1185 |        1140 |      2.97641e+06 |      1.67241e+06 |                        2298.39 |
+|        370 | Contoso Store Ayrshire                     | United Kingdom | Ayrshire                     |           2100 |      884 |         852 |      2.94454e+06 |      1.65604e+06 |                        1402.16 |
+|        360 | Contoso Store Armagh                       | United Kingdom | Armagh                       |           1300 |      893 |         843 |      2.90501e+06 |      1.59859e+06 |                        2234.62 |
+|        660 | Contoso Store West Virginia                | United States  | West Virginia                |           1785 |     1151 |        1097 |      2.8819e+06  |      1.60735e+06 |                        1614.51 |
+|        585 | Contoso Store North Dakota                 | United States  | North Dakota                 |           3500 |     1081 |        1039 |      2.85915e+06 |      1.6033e+06  |                         816.9  |
+|        430 | Contoso Store Alaska                       | United States  | Alaska                       |           1190 |     1162 |        1100 |      2.8265e+06  |      1.57944e+06 |                        2375.21 |
+|        380 | Contoso Store Belfast                      | United Kingdom | Belfast                      |           1800 |      851 |         811 |      2.80526e+06 |      1.55285e+06 |                        1558.48 |
+|        530 | Contoso Store Montana                      | United States  | Montana                      |           1260 |     1099 |        1053 |      2.65719e+06 |      1.5029e+06  |                        2108.88 |
+|         90 | Contoso Store Northwest Territories        | Canada         | Northwest Territories        |           1500 |     1325 |        1182 |      2.65473e+06 |      1.48885e+06 |                        1769.82 |
+|        470 | Contoso Store Hawaii                       | United States  | Hawaii                       |           1120 |     1124 |        1083 |      2.64023e+06 |      1.45911e+06 |                        2357.34 |
+|         80 | Contoso Store Newfoundland and Labrador    | Canada         | Newfoundland and Labrador    |           2105 |     1299 |        1165 |      2.50121e+06 |      1.39112e+06 |                        1188.22 |
+|        100 | Contoso Store Nunavut                      | Canada         | Nunavut                      |           1210 |     1284 |        1196 |      2.4317e+06  |      1.3593e+06  |                        2009.67 |
+|        490 | Contoso Store Iowa                         | United States  | Iowa                         |           2000 |     1013 |         943 |      2.42212e+06 |      1.34926e+06 |                        1211.06 |
+|        300 | Contoso Store Pesaro                       | Italy          | Pesaro                       |           2100 |      826 |         735 |      2.39534e+06 |      1.33726e+06 |                        1140.64 |
+|        620 | Contoso Store South Dakota                 | United States  | South Dakota                 |           1120 |      915 |         887 |      2.23007e+06 |      1.24001e+06 |                        1991.13 |
+|        220 | Contoso Store Freistaat Thüringen          | Germany        | Freistaat Thüringen          |           2000 |      823 |         738 |      2.21955e+06 |      1.25143e+06 |                        1109.78 |
+|        290 | Contoso Store Enna                         | Italy          | Enna                         |           1000 |      700 |         641 |      2.02588e+06 |      1.11846e+06 |                        2025.88 |
+|         74 | Contoso Store New Brunswick                | Canada         | New Brunswick                |           3500 |     1045 |         967 |      2.02441e+06 |      1.14088e+06 |                         578.4  |
+|        230 | Contoso Store Hamburg                      | Germany        | Hamburg                      |           1365 |      667 |         614 |      1.96684e+06 |      1.10189e+06 |                        1440.91 |
+|        270 | Contoso Store Sachsen-Anhalt               | Germany        | Sachsen-Anhalt               |           2000 |      704 |         621 |      1.94133e+06 |      1.08322e+06 |                         970.66 |
+|        240 | Contoso Store Hessen                       | Germany        | Hessen                       |           1855 |      694 |         629 |      1.92552e+06 |      1.08774e+06 |                        1038.02 |
+|        255 | Contoso Store Mecklenburg-Vorpommern       | Germany        | Mecklenburg-Vorpommern       |           2800 |      604 |         543 |      1.72326e+06 | 958428           |                         615.45 |
+|        190 | Contoso Store Berlin                       | Germany        | Berlin                       |           1295 |      601 |         555 |      1.64124e+06 | 901906           |                        1267.37 |
+|        630 | Contoso Store Utah                         | United States  | Utah                         |           2000 |      584 |         559 |      1.60847e+06 | 888753           |                         804.23 |
+|        340 | Contoso Store Groningen                    | Netherlands    | Groningen                    |           1365 |      541 |         484 |      1.46521e+06 | 822021           |                        1073.41 |
+|         50 | Contoso Store Victoria                     | Australia      | Victoria                     |           2000 |      847 |         746 |      1.46346e+06 | 812838           |                         731.73 |
+|        310 | Contoso Store Drenthe                      | Netherlands    | Drenthe                      |           1085 |      532 |         480 |      1.42436e+06 | 795685           |                        1312.77 |
+|        330 | Contoso Store Friesland                    | Netherlands    | Friesland                    |           1540 |      510 |         459 |      1.3411e+06  | 753247           |                         870.84 |
+|        210 | Contoso Store Freie Hansestadt Bremen      | Germany        | Freie Hansestadt Bremen      |            560 |      453 |         419 |      1.27602e+06 | 715359           |                        2278.6  |
+|        320 | Contoso Store Flevoland                    | Netherlands    | Flevoland                    |            910 |      478 |         433 |      1.26934e+06 | 709728           |                        1394.88 |
+|        465 | Contoso Store Delaware                     | United States  | Delaware                     |           1015 |      452 |         445 |      1.25637e+06 | 697103           |                        1237.8  |
+|        410 | Contoso Store Fermanagh                    | United Kingdom | Fermanagh                    |           2100 |      334 |         327 |      1.23098e+06 | 685819           |                         586.18 |
+|         35 | Contoso Store South Australia              | Australia      | South Australia              |           3000 |      582 |         528 |      1.14507e+06 | 634259           |                         381.69 |
+|         60 | Contoso Store Western Australia            | Australia      | Western Australia            |           2000 |      637 |         566 |      1.13992e+06 | 637864           |                         569.96 |
+|        260 | Contoso Store Saarland                     | Germany        | Saarland                     |            350 |      383 |         366 |      1.01802e+06 | 570402           |                        2908.63 |
+|        200 | Contoso Store Brandenburg                  | Germany        | Brandenburg                  |           1715 |      286 |         276 | 943693           | 534293           |                         550.26 |
+|         40 | Contoso Store Tasmania                     | Australia      | Tasmania                     |           2000 |      429 |         399 | 740693           | 414727           |                         370.35 |
+|        140 | Contoso Store Franche-Comté                | France         | Franche-Comté                |            350 |      223 |         216 | 690978           | 389435           |                        1974.22 |
+|        160 | Contoso Store Limousin                     | France         | Limousin                     |            385 |      222 |         210 | 610101           | 346889           |                        1584.68 |
+|        150 | Contoso Store La Réunion                   | France         | La Réunion                   |            400 |      186 |         181 | 602254           | 337765           |                        1505.64 |
+|        130 | Contoso Store Corse                        | France         | Corse                        |            245 |      203 |         201 | 569894           | 315505           |                        2326.1  |
+|         10 | Contoso Store Australian Capital Territory | Australia      | Australian Capital Territory |            595 |      320 |         304 | 564506           | 318220           |                         948.75 |
+|        180 | Contoso Store Mayotte                      | France         | Mayotte                      |            310 |      202 |         195 | 562221           | 316511           |                        1813.62 |
+|        120 | Contoso Store Basse-Normandie              | France         | Basse-Normandie              |            350 |      226 |         212 | 537618           | 299234           |                        1536.05 |
+|         72 | Contoso Store New Brunswick                | Canada         | New Brunswick                |           1500 |      262 |         257 | 533124           | 301775           |                         355.42 |
+|        170 | Contoso Store Martinique                   | France         | Martinique                   |            350 |      202 |         194 | 507023           | 283255           |                        1448.64 |
+|        280 | Contoso Store Caltanissetta                | Italy          | Caltanissetta                |           1200 |      114 |         112 | 401202           | 225101           |                         334.34 |
+|        580 | Contoso Store North Dakota                 | United States  | North Dakota                 |           1330 |       23 |          23 |  83122.2         |  47684           |                          62.5  |
+|         20 | Contoso Store Northern Territory           | Australia      | Northern Territory           |            665 |       23 |          23 |  63351.9         |  32486.1         |                          95.27 |
+|         30 | Contoso Store South Australia              | Australia      | South Australia              |           2000 |       24 |          24 |  53030.5         |  30734.2         |                          26.52 |
+|        250 | Contoso Store Mecklenburg-Vorpommern       | Germany        | Mecklenburg-Vorpommern       |           1610 |        9 |           9 |  35851           |  22062.5         |                          22.27 |
+|        520 | Contoso Store Mississippi                  | United States  | Mississippi                  |           2000 |       23 |          23 |  32968.8         |  17664.9         |                          16.48 |
+|        460 | Contoso Store Delaware                     | United States  | Delaware                     |           1015 |       11 |          11 |  21613.5         |  11822.5         |                          21.29 |
+|        110 | Contoso Store Yukon                        | Canada         | Yukon                        |           1210 |       15 |          15 |  19942           |  10703.4         |                          16.48 |
+|        350 | Contoso Store Zeeland                      | Netherlands    | Zeeland                      |           1225 |        5 |           5 |  10151.7         |   5542.17        |                           8.29 |
 
 ## Customer Concentration
 
