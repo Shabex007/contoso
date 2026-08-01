@@ -1,7 +1,7 @@
 """Run the Phase 1 audit and save a compact Markdown report.
 
 Usage:
-    python -m src.run_phase1_audit
+    python -m scripts.run_phase1_audit
 
 The script intentionally runs a curated set of small queries rather than
 attempting to parse every statement in the companion SQL audit file.
@@ -16,7 +16,7 @@ from pathlib import Path
 import pandas as pd
 from sqlalchemy import text
 
-from src.config import REPORTS_DIR
+from src.config import PHASE_1_REPORTS_DIR
 from src.database import connect, test_connection
 
 
@@ -37,6 +37,40 @@ QUERIES: dict[str, str] = {
                COUNT(*) AS total_order_lines,
                COUNT(DISTINCT customerkey) AS purchasing_customers
         FROM public.sales;
+    """,
+    "primary_key_duplicates": """
+        SELECT 'currencyexchange' AS table_name, COUNT(*) AS duplicate_groups
+        FROM (
+            SELECT date, fromcurrency, tocurrency
+            FROM public.currencyexchange
+            GROUP BY date, fromcurrency, tocurrency
+            HAVING COUNT(*) > 1
+        ) duplicates
+        UNION ALL
+        SELECT 'customer', COUNT(*) FROM (
+            SELECT customerkey FROM public.customer
+            GROUP BY customerkey HAVING COUNT(*) > 1
+        ) duplicates
+        UNION ALL
+        SELECT 'date', COUNT(*) FROM (
+            SELECT date FROM public.date GROUP BY date HAVING COUNT(*) > 1
+        ) duplicates
+        UNION ALL
+        SELECT 'product', COUNT(*) FROM (
+            SELECT productkey FROM public.product
+            GROUP BY productkey HAVING COUNT(*) > 1
+        ) duplicates
+        UNION ALL
+        SELECT 'sales', COUNT(*) FROM (
+            SELECT orderkey, linenumber FROM public.sales
+            GROUP BY orderkey, linenumber HAVING COUNT(*) > 1
+        ) duplicates
+        UNION ALL
+        SELECT 'store', COUNT(*) FROM (
+            SELECT storekey FROM public.store
+            GROUP BY storekey HAVING COUNT(*) > 1
+        ) duplicates
+        ORDER BY table_name;
     """,
     "foreign_key_orphans": """
         SELECT 'customer' AS dimension, COUNT(*) AS orphan_rows
@@ -120,6 +154,10 @@ def run_audit() -> dict[str, pd.DataFrame]:
 def determine_status(results: dict[str, pd.DataFrame]) -> tuple[str, list[str]]:
     issues: list[str] = []
 
+    duplicate_total = int(results["primary_key_duplicates"]["duplicate_groups"].sum())
+    if duplicate_total:
+        issues.append(f"{duplicate_total:,} duplicate primary-key groups found")
+
     orphan_total = int(results["foreign_key_orphans"]["orphan_rows"].sum())
     if orphan_total:
         issues.append(f"{orphan_total:,} orphaned sales relationships found")
@@ -154,8 +192,8 @@ def save_reports(version: str, results: dict[str, pd.DataFrame]) -> tuple[Path, 
     status, issues = determine_status(results)
     generated_at = datetime.now().astimezone().isoformat(timespec="seconds")
 
-    markdown_path = REPORTS_DIR / "phase1_database_audit.md"
-    json_path = REPORTS_DIR / "phase1_database_audit.json"
+    markdown_path = PHASE_1_REPORTS_DIR / "database_audit.md"
+    json_path = PHASE_1_REPORTS_DIR / "database_audit.json"
 
     sections = [
         "# Phase 1 — Database Audit",

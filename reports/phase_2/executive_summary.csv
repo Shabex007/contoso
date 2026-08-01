@@ -1,0 +1,2 @@
+first_order_date,last_order_date,total_orders,total_order_lines,purchasing_customers,units_sold,revenue_usd,cost_usd,profit_usd,profit_margin_pct,average_order_value_usd
+2015-01-01,2024-04-20,83130,199873,49487,628370,206273146.45,90893542.43,115379604.03,55.94,2481.33

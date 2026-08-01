@@ -152,7 +152,7 @@ SELECT
     COUNT(*) FILTER (WHERE deliverydate IS NULL) AS missing_deliverydate,
     COUNT(*) FILTER (WHERE deliverydate < orderdate) AS delivered_before_order,
     COUNT(*) FILTER (WHERE deliverydate = orderdate) AS same_day_delivery,
-    ROUND(AVG(deliverydate - orderdate)::numeric, 2) AS average_delivery_days,
+    ROUND(CAST(AVG(deliverydate - orderdate) AS numeric), 2) AS average_delivery_days,
     MAX(deliverydate - orderdate) AS maximum_delivery_days
 FROM public.sales;
 
@@ -212,7 +212,7 @@ FROM public.sales;
 SELECT
     MIN(quantity) AS min_quantity,
     MAX(quantity) AS max_quantity,
-    ROUND(AVG(quantity)::numeric, 2) AS avg_quantity,
+    ROUND(CAST(AVG(quantity) AS numeric), 2) AS avg_quantity,
     MIN(unitprice) AS min_unitprice,
     MAX(unitprice) AS max_unitprice,
     MIN(netprice) AS min_netprice,
@@ -223,9 +223,9 @@ FROM public.sales;
 
 -- Revenue and profit are calculated at line level.
 SELECT
-    ROUND(SUM(quantity * netprice)::numeric, 2) AS native_currency_revenue,
-    ROUND(SUM(quantity * unitcost)::numeric, 2) AS native_currency_cost,
-    ROUND(SUM(quantity * (netprice - unitcost))::numeric, 2) AS native_currency_profit
+    ROUND(CAST(SUM(quantity * netprice) AS numeric), 2) AS native_currency_revenue,
+    ROUND(CAST(SUM(quantity * unitcost) AS numeric), 2) AS native_currency_cost,
+    ROUND(CAST(SUM(quantity * (netprice - unitcost)) AS numeric), 2) AS native_currency_profit
 FROM public.sales;
 
 -- ================================================================
@@ -274,7 +274,7 @@ ORDER BY s.currencycode;
 SELECT
     MIN(age) AS minimum_age,
     MAX(age) AS maximum_age,
-    ROUND(AVG(age)::numeric, 2) AS average_age,
+    ROUND(CAST(AVG(age) AS numeric), 2) AS average_age,
     COUNT(*) FILTER (WHERE age < 0 OR age > 110) AS implausible_age,
     COUNT(*) FILTER (WHERE birthday > CURRENT_DATE) AS future_birthdays,
     COUNT(*) FILTER (WHERE enddt < startdt) AS invalid_customer_periods,
@@ -318,7 +318,7 @@ SELECT
     COUNT(DISTINCT orderkey) AS orders,
     COUNT(*) AS order_lines,
     COUNT(DISTINCT customerkey) AS customers,
-    ROUND(SUM(quantity * netprice)::numeric, 2) AS native_currency_revenue
+    ROUND(CAST(SUM(quantity * netprice) AS numeric), 2) AS native_currency_revenue
 FROM public.sales
 GROUP BY 1
 ORDER BY 1;
@@ -347,7 +347,7 @@ ORDER BY stores DESC;
 SELECT
     COUNT(*) AS order_lines,
     COUNT(DISTINCT orderkey) AS orders,
-    ROUND(COUNT(*)::numeric / NULLIF(COUNT(DISTINCT orderkey), 0), 2) AS average_lines_per_order,
+    ROUND(CAST(COUNT(*) AS numeric) / NULLIF(COUNT(DISTINCT orderkey), 0), 2) AS average_lines_per_order,
     MAX(lines_per_order) AS maximum_lines_per_order
 FROM (
     SELECT orderkey, COUNT(*) OVER (PARTITION BY orderkey) AS lines_per_order
@@ -370,12 +370,12 @@ ORDER BY lines_per_order;
 -- ================================================================
 
 SELECT
-    EXTRACT(YEAR FROM orderdate)::integer AS order_year,
+    CAST(EXTRACT(YEAR FROM orderdate) AS integer) AS order_year,
     COUNT(DISTINCT orderkey) AS orders,
     COUNT(DISTINCT customerkey) AS customers,
     SUM(quantity) AS units,
-    ROUND(SUM(quantity * netprice)::numeric, 2) AS revenue,
-    ROUND(SUM(quantity * (netprice - unitcost))::numeric, 2) AS profit
+    ROUND(CAST(SUM(quantity * netprice) AS numeric), 2) AS revenue,
+    ROUND(CAST(SUM(quantity * (netprice - unitcost)) AS numeric), 2) AS profit
 FROM public.sales
 GROUP BY EXTRACT(YEAR FROM orderdate)
 ORDER BY order_year;

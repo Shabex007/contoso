@@ -1,0 +1,1671 @@
+{
+  "generated_at": "2026-08-01T11:32:49+05:30",
+  "database_version": "PostgreSQL 18.3 on x86_64-windows, compiled by msvc-19.44.35225, 64-bit",
+  "currency_convention": "USD = local amount / exchangerate",
+  "coverage_note": "2024 is YTD through 2024-04-20",
+  "results": {
+    "executive_summary": [
+      {
+        "first_order_date": "2015-01-01",
+        "last_order_date": "2024-04-20",
+        "total_orders": 83130,
+        "total_order_lines": 199873,
+        "purchasing_customers": 49487,
+        "units_sold": 628370,
+        "revenue_usd": 206273146.45,
+        "cost_usd": 90893542.43,
+        "profit_usd": 115379604.03,
+        "profit_margin_pct": 55.94,
+        "average_order_value_usd": 2481.33
+      }
+    ],
+    "yearly_performance": [
+      {
+        "year": 2015,
+        "orders": 2874,
+        "customers": 2825,
+        "units": 21591,
+        "revenue_usd": 8088062.26,
+        "profit_usd": 4545092.39,
+        "profit_margin_pct": 56.2,
+        "revenue_growth_pct": null,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2016,
+        "orders": 3604,
+        "customers": 3523,
+        "units": 26869,
+        "revenue_usd": 10919848.09,
+        "profit_usd": 6104797.18,
+        "profit_margin_pct": 55.91,
+        "revenue_growth_pct": 35.01,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2017,
+        "orders": 4539,
+        "customers": 4391,
+        "units": 33903,
+        "revenue_usd": 13790516.76,
+        "profit_usd": 7715204.25,
+        "profit_margin_pct": 55.95,
+        "revenue_growth_pct": 26.29,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2018,
+        "orders": 9263,
+        "customers": 8641,
+        "units": 69587,
+        "revenue_usd": 25892106.08,
+        "profit_usd": 14446597.38,
+        "profit_margin_pct": 55.8,
+        "revenue_growth_pct": 87.75,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2019,
+        "orders": 11162,
+        "customers": 10251,
+        "units": 85066,
+        "revenue_usd": 31975653.16,
+        "profit_usd": 17865935.55,
+        "profit_margin_pct": 55.87,
+        "revenue_growth_pct": 23.5,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2020,
+        "orders": 4806,
+        "customers": 4656,
+        "units": 35234,
+        "revenue_usd": 11200550.93,
+        "profit_usd": 6263569.46,
+        "profit_margin_pct": 55.92,
+        "revenue_growth_pct": -64.97,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2021,
+        "orders": 8252,
+        "customers": 7754,
+        "units": 62108,
+        "revenue_usd": 21981824.65,
+        "profit_usd": 12319522.82,
+        "profit_margin_pct": 56.04,
+        "revenue_growth_pct": 96.26,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2022,
+        "orders": 18895,
+        "customers": 16388,
+        "units": 143836,
+        "revenue_usd": 42915264.11,
+        "profit_usd": 23960266.47,
+        "profit_margin_pct": 55.83,
+        "revenue_growth_pct": 95.23,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2023,
+        "orders": 15503,
+        "customers": 13746,
+        "units": 118173,
+        "revenue_usd": 31487885.24,
+        "profit_usd": 17666865.54,
+        "profit_margin_pct": 56.11,
+        "revenue_growth_pct": -26.63,
+        "coverage": "Complete year"
+      },
+      {
+        "year": 2024,
+        "orders": 4232,
+        "customers": 4097,
+        "units": 32003,
+        "revenue_usd": 8021435.18,
+        "profit_usd": 4491753.0,
+        "profit_margin_pct": 56.0,
+        "revenue_growth_pct": -74.53,
+        "coverage": "YTD through 2024-04-20"
+      }
+    ],
+    "monthly_trend": [
+      {
+        "month": "2015-01-01",
+        "orders": 200,
+        "customers": 200,
+        "units": 1469,
+        "revenue_usd": 492333.08,
+        "profit_usd": 280261.46,
+        "average_order_value_usd": 2461.67
+      },
+      {
+        "month": "2015-02-01",
+        "orders": 292,
+        "customers": 291,
+        "units": 2047,
+        "revenue_usd": 754890.51,
+        "profit_usd": 430206.83,
+        "average_order_value_usd": 2585.24
+      },
+      {
+        "month": "2015-03-01",
+        "orders": 139,
+        "customers": 139,
+        "units": 977,
+        "revenue_usd": 380417.65,
+        "profit_usd": 219461.42,
+        "average_order_value_usd": 2736.82
+      },
+      {
+        "month": "2015-04-01",
+        "orders": 78,
+        "customers": 78,
+        "units": 530,
+        "revenue_usd": 166474.2,
+        "profit_usd": 93237.3,
+        "average_order_value_usd": 2134.28
+      },
+      {
+        "month": "2015-05-01",
+        "orders": 236,
+        "customers": 236,
+        "units": 1635,
+        "revenue_usd": 615529.1,
+        "profit_usd": 341724.61,
+        "average_order_value_usd": 2608.17
+      },
+      {
+        "month": "2015-06-01",
+        "orders": 240,
+        "customers": 238,
+        "units": 1906,
+        "revenue_usd": 826290.85,
+        "profit_usd": 462940.31,
+        "average_order_value_usd": 3442.88
+      },
+      {
+        "month": "2015-07-01",
+        "orders": 228,
+        "customers": 227,
+        "units": 1828,
+        "revenue_usd": 718486.13,
+        "profit_usd": 402137.23,
+        "average_order_value_usd": 3151.25
+      },
+      {
+        "month": "2015-08-01",
+        "orders": 235,
+        "customers": 235,
+        "units": 1804,
+        "revenue_usd": 795148.53,
+        "profit_usd": 452981.4,
+        "average_order_value_usd": 3383.61
+      },
+      {
+        "month": "2015-09-01",
+        "orders": 277,
+        "customers": 277,
+        "units": 2134,
+        "revenue_usd": 781285.86,
+        "profit_usd": 434823.0,
+        "average_order_value_usd": 2820.53
+      },
+      {
+        "month": "2015-10-01",
+        "orders": 304,
+        "customers": 304,
+        "units": 2426,
+        "revenue_usd": 868496.61,
+        "profit_usd": 481216.58,
+        "average_order_value_usd": 2856.9
+      },
+      {
+        "month": "2015-11-01",
+        "orders": 276,
+        "customers": 275,
+        "units": 2165,
+        "revenue_usd": 731101.88,
+        "profit_usd": 408864.29,
+        "average_order_value_usd": 2648.92
+      },
+      {
+        "month": "2015-12-01",
+        "orders": 369,
+        "customers": 367,
+        "units": 2670,
+        "revenue_usd": 957607.87,
+        "profit_usd": 537237.94,
+        "average_order_value_usd": 2595.14
+      },
+      {
+        "month": "2016-01-01",
+        "orders": 325,
+        "customers": 323,
+        "units": 2371,
+        "revenue_usd": 873062.14,
+        "profit_usd": 485472.15,
+        "average_order_value_usd": 2686.35
+      },
+      {
+        "month": "2016-02-01",
+        "orders": 430,
+        "customers": 429,
+        "units": 3163,
+        "revenue_usd": 1305745.9,
+        "profit_usd": 742049.11,
+        "average_order_value_usd": 3036.62
+      },
+      {
+        "month": "2016-03-01",
+        "orders": 208,
+        "customers": 207,
+        "units": 1624,
+        "revenue_usd": 678082.29,
+        "profit_usd": 377985.65,
+        "average_order_value_usd": 3260.01
+      },
+      {
+        "month": "2016-04-01",
+        "orders": 123,
+        "customers": 123,
+        "units": 1014,
+        "revenue_usd": 443743.69,
+        "profit_usd": 251024.05,
+        "average_order_value_usd": 3607.67
+      },
+      {
+        "month": "2016-05-01",
+        "orders": 303,
+        "customers": 300,
+        "units": 2284,
+        "revenue_usd": 891540.77,
+        "profit_usd": 498851.98,
+        "average_order_value_usd": 2942.38
+      },
+      {
+        "month": "2016-06-01",
+        "orders": 315,
+        "customers": 312,
+        "units": 2417,
+        "revenue_usd": 1014616.26,
+        "profit_usd": 563944.56,
+        "average_order_value_usd": 3221.0
+      },
+      {
+        "month": "2016-07-01",
+        "orders": 265,
+        "customers": 264,
+        "units": 1889,
+        "revenue_usd": 852671.38,
+        "profit_usd": 483854.6,
+        "average_order_value_usd": 3217.63
+      },
+      {
+        "month": "2016-08-01",
+        "orders": 292,
+        "customers": 292,
+        "units": 2068,
+        "revenue_usd": 737219.76,
+        "profit_usd": 405753.27,
+        "average_order_value_usd": 2524.73
+      },
+      {
+        "month": "2016-09-01",
+        "orders": 315,
+        "customers": 312,
+        "units": 2246,
+        "revenue_usd": 859570.7,
+        "profit_usd": 480928.4,
+        "average_order_value_usd": 2728.8
+      },
+      {
+        "month": "2016-10-01",
+        "orders": 312,
+        "customers": 311,
+        "units": 2309,
+        "revenue_usd": 839675.35,
+        "profit_usd": 455217.26,
+        "average_order_value_usd": 2691.27
+      },
+      {
+        "month": "2016-11-01",
+        "orders": 311,
+        "customers": 310,
+        "units": 2300,
+        "revenue_usd": 975194.17,
+        "profit_usd": 539401.41,
+        "average_order_value_usd": 3135.67
+      },
+      {
+        "month": "2016-12-01",
+        "orders": 405,
+        "customers": 405,
+        "units": 3184,
+        "revenue_usd": 1448725.66,
+        "profit_usd": 820314.74,
+        "average_order_value_usd": 3577.1
+      },
+      {
+        "month": "2017-01-01",
+        "orders": 332,
+        "customers": 332,
+        "units": 2650,
+        "revenue_usd": 953913.68,
+        "profit_usd": 527430.57,
+        "average_order_value_usd": 2873.23
+      },
+      {
+        "month": "2017-02-01",
+        "orders": 452,
+        "customers": 449,
+        "units": 3271,
+        "revenue_usd": 1435487.65,
+        "profit_usd": 803574.47,
+        "average_order_value_usd": 3175.86
+      },
+      {
+        "month": "2017-03-01",
+        "orders": 240,
+        "customers": 240,
+        "units": 1824,
+        "revenue_usd": 649526.78,
+        "profit_usd": 353586.16,
+        "average_order_value_usd": 2706.36
+      },
+      {
+        "month": "2017-04-01",
+        "orders": 123,
+        "customers": 123,
+        "units": 766,
+        "revenue_usd": 265285.06,
+        "profit_usd": 149257.27,
+        "average_order_value_usd": 2156.79
+      },
+      {
+        "month": "2017-05-01",
+        "orders": 359,
+        "customers": 356,
+        "units": 2691,
+        "revenue_usd": 1123001.82,
+        "profit_usd": 628779.04,
+        "average_order_value_usd": 3128.14
+      },
+      {
+        "month": "2017-06-01",
+        "orders": 358,
+        "customers": 355,
+        "units": 2627,
+        "revenue_usd": 1227625.07,
+        "profit_usd": 696335.91,
+        "average_order_value_usd": 3429.12
+      },
+      {
+        "month": "2017-07-01",
+        "orders": 332,
+        "customers": 332,
+        "units": 2323,
+        "revenue_usd": 880694.07,
+        "profit_usd": 489846.26,
+        "average_order_value_usd": 2652.69
+      },
+      {
+        "month": "2017-08-01",
+        "orders": 377,
+        "customers": 375,
+        "units": 2872,
+        "revenue_usd": 1204768.28,
+        "profit_usd": 672330.53,
+        "average_order_value_usd": 3195.67
+      },
+      {
+        "month": "2017-09-01",
+        "orders": 424,
+        "customers": 422,
+        "units": 3038,
+        "revenue_usd": 1259890.79,
+        "profit_usd": 704747.55,
+        "average_order_value_usd": 2971.44
+      },
+      {
+        "month": "2017-10-01",
+        "orders": 446,
+        "customers": 446,
+        "units": 3491,
+        "revenue_usd": 1370725.87,
+        "profit_usd": 765073.26,
+        "average_order_value_usd": 3073.38
+      },
+      {
+        "month": "2017-11-01",
+        "orders": 482,
+        "customers": 482,
+        "units": 3508,
+        "revenue_usd": 1524423.25,
+        "profit_usd": 869266.16,
+        "average_order_value_usd": 3162.7
+      },
+      {
+        "month": "2017-12-01",
+        "orders": 614,
+        "customers": 610,
+        "units": 4842,
+        "revenue_usd": 1895174.44,
+        "profit_usd": 1054977.06,
+        "average_order_value_usd": 3086.6
+      },
+      {
+        "month": "2018-01-01",
+        "orders": 589,
+        "customers": 586,
+        "units": 4619,
+        "revenue_usd": 1879523.62,
+        "profit_usd": 1051978.47,
+        "average_order_value_usd": 3191.04
+      },
+      {
+        "month": "2018-02-01",
+        "orders": 799,
+        "customers": 796,
+        "units": 5938,
+        "revenue_usd": 2390704.84,
+        "profit_usd": 1345615.58,
+        "average_order_value_usd": 2992.12
+      },
+      {
+        "month": "2018-03-01",
+        "orders": 460,
+        "customers": 459,
+        "units": 3516,
+        "revenue_usd": 1317222.94,
+        "profit_usd": 726670.93,
+        "average_order_value_usd": 2863.53
+      },
+      {
+        "month": "2018-04-01",
+        "orders": 253,
+        "customers": 251,
+        "units": 1905,
+        "revenue_usd": 748198.59,
+        "profit_usd": 417743.33,
+        "average_order_value_usd": 2957.31
+      },
+      {
+        "month": "2018-05-01",
+        "orders": 744,
+        "customers": 741,
+        "units": 5376,
+        "revenue_usd": 1814421.56,
+        "profit_usd": 1004790.05,
+        "average_order_value_usd": 2438.74
+      },
+      {
+        "month": "2018-06-01",
+        "orders": 1027,
+        "customers": 1024,
+        "units": 7860,
+        "revenue_usd": 2993131.25,
+        "profit_usd": 1667103.87,
+        "average_order_value_usd": 2914.44
+      },
+      {
+        "month": "2018-07-01",
+        "orders": 681,
+        "customers": 676,
+        "units": 4940,
+        "revenue_usd": 1846384.25,
+        "profit_usd": 1024464.53,
+        "average_order_value_usd": 2711.28
+      },
+      {
+        "month": "2018-08-01",
+        "orders": 806,
+        "customers": 801,
+        "units": 5907,
+        "revenue_usd": 2127880.27,
+        "profit_usd": 1186140.05,
+        "average_order_value_usd": 2640.05
+      },
+      {
+        "month": "2018-09-01",
+        "orders": 857,
+        "customers": 854,
+        "units": 6186,
+        "revenue_usd": 2305241.13,
+        "profit_usd": 1291427.03,
+        "average_order_value_usd": 2689.9
+      },
+      {
+        "month": "2018-10-01",
+        "orders": 936,
+        "customers": 931,
+        "units": 7247,
+        "revenue_usd": 2694623.55,
+        "profit_usd": 1512597.63,
+        "average_order_value_usd": 2878.87
+      },
+      {
+        "month": "2018-11-01",
+        "orders": 947,
+        "customers": 939,
+        "units": 7296,
+        "revenue_usd": 2573917.72,
+        "profit_usd": 1433024.36,
+        "average_order_value_usd": 2717.97
+      },
+      {
+        "month": "2018-12-01",
+        "orders": 1164,
+        "customers": 1155,
+        "units": 8797,
+        "revenue_usd": 3200856.34,
+        "profit_usd": 1785041.55,
+        "average_order_value_usd": 2749.88
+      },
+      {
+        "month": "2019-01-01",
+        "orders": 1099,
+        "customers": 1093,
+        "units": 8273,
+        "revenue_usd": 3152469.96,
+        "profit_usd": 1761928.73,
+        "average_order_value_usd": 2868.49
+      },
+      {
+        "month": "2019-02-01",
+        "orders": 1362,
+        "customers": 1341,
+        "units": 10359,
+        "revenue_usd": 3951840.22,
+        "profit_usd": 2184892.48,
+        "average_order_value_usd": 2901.5
+      },
+      {
+        "month": "2019-03-01",
+        "orders": 735,
+        "customers": 732,
+        "units": 5739,
+        "revenue_usd": 2180415.67,
+        "profit_usd": 1230645.13,
+        "average_order_value_usd": 2966.55
+      },
+      {
+        "month": "2019-04-01",
+        "orders": 394,
+        "customers": 393,
+        "units": 3040,
+        "revenue_usd": 1133906.49,
+        "profit_usd": 631691.75,
+        "average_order_value_usd": 2877.94
+      },
+      {
+        "month": "2019-05-01",
+        "orders": 1039,
+        "customers": 1032,
+        "units": 7988,
+        "revenue_usd": 3026572.31,
+        "profit_usd": 1689549.24,
+        "average_order_value_usd": 2912.97
+      },
+      {
+        "month": "2019-06-01",
+        "orders": 981,
+        "customers": 967,
+        "units": 7531,
+        "revenue_usd": 2737286.74,
+        "profit_usd": 1514111.18,
+        "average_order_value_usd": 2790.3
+      },
+      {
+        "month": "2019-07-01",
+        "orders": 859,
+        "customers": 853,
+        "units": 6346,
+        "revenue_usd": 2413148.67,
+        "profit_usd": 1353135.75,
+        "average_order_value_usd": 2809.25
+      },
+      {
+        "month": "2019-08-01",
+        "orders": 928,
+        "customers": 924,
+        "units": 7043,
+        "revenue_usd": 2657992.55,
+        "profit_usd": 1491646.54,
+        "average_order_value_usd": 2864.22
+      },
+      {
+        "month": "2019-09-01",
+        "orders": 893,
+        "customers": 887,
+        "units": 6843,
+        "revenue_usd": 2655823.73,
+        "profit_usd": 1493573.38,
+        "average_order_value_usd": 2974.05
+      },
+      {
+        "month": "2019-10-01",
+        "orders": 956,
+        "customers": 947,
+        "units": 7484,
+        "revenue_usd": 2631310.51,
+        "profit_usd": 1469062.23,
+        "average_order_value_usd": 2752.42
+      },
+      {
+        "month": "2019-11-01",
+        "orders": 905,
+        "customers": 899,
+        "units": 6978,
+        "revenue_usd": 2736681.62,
+        "profit_usd": 1540328.99,
+        "average_order_value_usd": 3023.96
+      },
+      {
+        "month": "2019-12-01",
+        "orders": 1011,
+        "customers": 1003,
+        "units": 7442,
+        "revenue_usd": 2698204.69,
+        "profit_usd": 1505370.15,
+        "average_order_value_usd": 2668.85
+      },
+      {
+        "month": "2020-01-01",
+        "orders": 938,
+        "customers": 934,
+        "units": 6970,
+        "revenue_usd": 2166526.91,
+        "profit_usd": 1214263.91,
+        "average_order_value_usd": 2309.73
+      },
+      {
+        "month": "2020-02-01",
+        "orders": 1146,
+        "customers": 1139,
+        "units": 8451,
+        "revenue_usd": 2676337.02,
+        "profit_usd": 1492506.45,
+        "average_order_value_usd": 2335.37
+      },
+      {
+        "month": "2020-03-01",
+        "orders": 498,
+        "customers": 497,
+        "units": 3547,
+        "revenue_usd": 1112334.4,
+        "profit_usd": 622288.66,
+        "average_order_value_usd": 2233.6
+      },
+      {
+        "month": "2020-04-01",
+        "orders": 233,
+        "customers": 233,
+        "units": 1577,
+        "revenue_usd": 507797.69,
+        "profit_usd": 280230.95,
+        "average_order_value_usd": 2179.39
+      },
+      {
+        "month": "2020-05-01",
+        "orders": 459,
+        "customers": 459,
+        "units": 3546,
+        "revenue_usd": 1141376.19,
+        "profit_usd": 647870.66,
+        "average_order_value_usd": 2486.66
+      },
+      {
+        "month": "2020-06-01",
+        "orders": 349,
+        "customers": 346,
+        "units": 2543,
+        "revenue_usd": 831763.2,
+        "profit_usd": 471407.95,
+        "average_order_value_usd": 2383.28
+      },
+      {
+        "month": "2020-07-01",
+        "orders": 243,
+        "customers": 243,
+        "units": 1835,
+        "revenue_usd": 582767.95,
+        "profit_usd": 326896.53,
+        "average_order_value_usd": 2398.22
+      },
+      {
+        "month": "2020-08-01",
+        "orders": 197,
+        "customers": 197,
+        "units": 1453,
+        "revenue_usd": 539434.07,
+        "profit_usd": 302753.56,
+        "average_order_value_usd": 2738.24
+      },
+      {
+        "month": "2020-09-01",
+        "orders": 175,
+        "customers": 175,
+        "units": 1186,
+        "revenue_usd": 320144.0,
+        "profit_usd": 175223.19,
+        "average_order_value_usd": 1829.39
+      },
+      {
+        "month": "2020-10-01",
+        "orders": 171,
+        "customers": 171,
+        "units": 1245,
+        "revenue_usd": 404361.06,
+        "profit_usd": 225550.54,
+        "average_order_value_usd": 2364.68
+      },
+      {
+        "month": "2020-11-01",
+        "orders": 156,
+        "customers": 156,
+        "units": 1151,
+        "revenue_usd": 348314.38,
+        "profit_usd": 192263.23,
+        "average_order_value_usd": 2232.78
+      },
+      {
+        "month": "2020-12-01",
+        "orders": 241,
+        "customers": 241,
+        "units": 1730,
+        "revenue_usd": 569394.05,
+        "profit_usd": 312313.82,
+        "average_order_value_usd": 2362.63
+      },
+      {
+        "month": "2021-01-01",
+        "orders": 243,
+        "customers": 243,
+        "units": 1914,
+        "revenue_usd": 714957.71,
+        "profit_usd": 399863.56,
+        "average_order_value_usd": 2942.21
+      },
+      {
+        "month": "2021-02-01",
+        "orders": 414,
+        "customers": 413,
+        "units": 3159,
+        "revenue_usd": 1090031.56,
+        "profit_usd": 608143.01,
+        "average_order_value_usd": 2632.93
+      },
+      {
+        "month": "2021-03-01",
+        "orders": 258,
+        "customers": 258,
+        "units": 1952,
+        "revenue_usd": 713798.84,
+        "profit_usd": 402856.5,
+        "average_order_value_usd": 2766.66
+      },
+      {
+        "month": "2021-04-01",
+        "orders": 186,
+        "customers": 186,
+        "units": 1555,
+        "revenue_usd": 553867.69,
+        "profit_usd": 318577.43,
+        "average_order_value_usd": 2977.78
+      },
+      {
+        "month": "2021-05-01",
+        "orders": 590,
+        "customers": 589,
+        "units": 4353,
+        "revenue_usd": 1594090.93,
+        "profit_usd": 901253.81,
+        "average_order_value_usd": 2701.85
+      },
+      {
+        "month": "2021-06-01",
+        "orders": 712,
+        "customers": 710,
+        "units": 5280,
+        "revenue_usd": 1856606.58,
+        "profit_usd": 1021395.88,
+        "average_order_value_usd": 2607.59
+      },
+      {
+        "month": "2021-07-01",
+        "orders": 701,
+        "customers": 696,
+        "units": 5231,
+        "revenue_usd": 1861949.53,
+        "profit_usd": 1040379.08,
+        "average_order_value_usd": 2656.13
+      },
+      {
+        "month": "2021-08-01",
+        "orders": 758,
+        "customers": 754,
+        "units": 5704,
+        "revenue_usd": 2052547.07,
+        "profit_usd": 1160504.55,
+        "average_order_value_usd": 2707.85
+      },
+      {
+        "month": "2021-09-01",
+        "orders": 913,
+        "customers": 910,
+        "units": 6781,
+        "revenue_usd": 2561159.86,
+        "profit_usd": 1449349.02,
+        "average_order_value_usd": 2805.21
+      },
+      {
+        "month": "2021-10-01",
+        "orders": 992,
+        "customers": 988,
+        "units": 7588,
+        "revenue_usd": 2619592.23,
+        "profit_usd": 1470566.75,
+        "average_order_value_usd": 2640.72
+      },
+      {
+        "month": "2021-11-01",
+        "orders": 1041,
+        "customers": 1035,
+        "units": 7958,
+        "revenue_usd": 2706833.27,
+        "profit_usd": 1506271.63,
+        "average_order_value_usd": 2600.22
+      },
+      {
+        "month": "2021-12-01",
+        "orders": 1444,
+        "customers": 1435,
+        "units": 10633,
+        "revenue_usd": 3656389.39,
+        "profit_usd": 2040361.6,
+        "average_order_value_usd": 2532.13
+      },
+      {
+        "month": "2022-01-01",
+        "orders": 1372,
+        "customers": 1362,
+        "units": 10430,
+        "revenue_usd": 3753356.1,
+        "profit_usd": 2112847.73,
+        "average_order_value_usd": 2735.68
+      },
+      {
+        "month": "2022-02-01",
+        "orders": 1887,
+        "customers": 1871,
+        "units": 14304,
+        "revenue_usd": 4884187.1,
+        "profit_usd": 2700626.33,
+        "average_order_value_usd": 2588.33
+      },
+      {
+        "month": "2022-03-01",
+        "orders": 1116,
+        "customers": 1105,
+        "units": 8385,
+        "revenue_usd": 2823109.67,
+        "profit_usd": 1583503.1,
+        "average_order_value_usd": 2529.67
+      },
+      {
+        "month": "2022-04-01",
+        "orders": 701,
+        "customers": 696,
+        "units": 5173,
+        "revenue_usd": 1760042.21,
+        "profit_usd": 984541.68,
+        "average_order_value_usd": 2510.76
+      },
+      {
+        "month": "2022-05-01",
+        "orders": 1667,
+        "customers": 1652,
+        "units": 12295,
+        "revenue_usd": 4277828.57,
+        "profit_usd": 2399462.52,
+        "average_order_value_usd": 2566.18
+      },
+      {
+        "month": "2022-06-01",
+        "orders": 1773,
+        "customers": 1741,
+        "units": 13913,
+        "revenue_usd": 4590336.96,
+        "profit_usd": 2552593.39,
+        "average_order_value_usd": 2589.02
+      },
+      {
+        "month": "2022-07-01",
+        "orders": 1589,
+        "customers": 1564,
+        "units": 12240,
+        "revenue_usd": 3122681.49,
+        "profit_usd": 1734309.09,
+        "average_order_value_usd": 1965.19
+      },
+      {
+        "month": "2022-08-01",
+        "orders": 1678,
+        "customers": 1647,
+        "units": 12671,
+        "revenue_usd": 3457559.17,
+        "profit_usd": 1928485.94,
+        "average_order_value_usd": 2060.52
+      },
+      {
+        "month": "2022-09-01",
+        "orders": 1755,
+        "customers": 1731,
+        "units": 13660,
+        "revenue_usd": 3552731.12,
+        "profit_usd": 1991843.27,
+        "average_order_value_usd": 2024.35
+      },
+      {
+        "month": "2022-10-01",
+        "orders": 1736,
+        "customers": 1705,
+        "units": 13444,
+        "revenue_usd": 3469975.21,
+        "profit_usd": 1941377.25,
+        "average_order_value_usd": 1998.83
+      },
+      {
+        "month": "2022-11-01",
+        "orders": 1634,
+        "customers": 1611,
+        "units": 12639,
+        "revenue_usd": 3205864.15,
+        "profit_usd": 1784942.11,
+        "average_order_value_usd": 1961.97
+      },
+      {
+        "month": "2022-12-01",
+        "orders": 1987,
+        "customers": 1960,
+        "units": 14682,
+        "revenue_usd": 4017592.35,
+        "profit_usd": 2245734.07,
+        "average_order_value_usd": 2021.94
+      },
+      {
+        "month": "2023-01-01",
+        "orders": 1593,
+        "customers": 1579,
+        "units": 12411,
+        "revenue_usd": 3468428.46,
+        "profit_usd": 1951984.69,
+        "average_order_value_usd": 2177.29
+      },
+      {
+        "month": "2023-02-01",
+        "orders": 1979,
+        "customers": 1946,
+        "units": 15068,
+        "revenue_usd": 4226135.29,
+        "profit_usd": 2374775.01,
+        "average_order_value_usd": 2135.49
+      },
+      {
+        "month": "2023-03-01",
+        "orders": 1072,
+        "customers": 1056,
+        "units": 8059,
+        "revenue_usd": 2114327.35,
+        "profit_usd": 1177871.59,
+        "average_order_value_usd": 1972.32
+      },
+      {
+        "month": "2023-04-01",
+        "orders": 557,
+        "customers": 551,
+        "units": 4049,
+        "revenue_usd": 1162645.92,
+        "profit_usd": 656844.81,
+        "average_order_value_usd": 2087.34
+      },
+      {
+        "month": "2023-05-01",
+        "orders": 1380,
+        "customers": 1363,
+        "units": 10231,
+        "revenue_usd": 2790501.05,
+        "profit_usd": 1567137.49,
+        "average_order_value_usd": 2022.1
+      },
+      {
+        "month": "2023-06-01",
+        "orders": 1314,
+        "customers": 1301,
+        "units": 10206,
+        "revenue_usd": 2814707.59,
+        "profit_usd": 1573567.64,
+        "average_order_value_usd": 2142.09
+      },
+      {
+        "month": "2023-07-01",
+        "orders": 1137,
+        "customers": 1126,
+        "units": 8540,
+        "revenue_usd": 2292478.37,
+        "profit_usd": 1285580.1,
+        "average_order_value_usd": 2016.25
+      },
+      {
+        "month": "2023-08-01",
+        "orders": 1209,
+        "customers": 1198,
+        "units": 9552,
+        "revenue_usd": 2506880.29,
+        "profit_usd": 1410170.03,
+        "average_order_value_usd": 2073.52
+      },
+      {
+        "month": "2023-09-01",
+        "orders": 1268,
+        "customers": 1255,
+        "units": 9464,
+        "revenue_usd": 2500007.39,
+        "profit_usd": 1406043.57,
+        "average_order_value_usd": 1971.61
+      },
+      {
+        "month": "2023-10-01",
+        "orders": 1232,
+        "customers": 1217,
+        "units": 9442,
+        "revenue_usd": 2384326.12,
+        "profit_usd": 1337830.92,
+        "average_order_value_usd": 1935.33
+      },
+      {
+        "month": "2023-11-01",
+        "orders": 1262,
+        "customers": 1246,
+        "units": 9925,
+        "revenue_usd": 2497771.32,
+        "profit_usd": 1401702.52,
+        "average_order_value_usd": 1979.22
+      },
+      {
+        "month": "2023-12-01",
+        "orders": 1500,
+        "customers": 1484,
+        "units": 11226,
+        "revenue_usd": 2729676.08,
+        "profit_usd": 1523357.17,
+        "average_order_value_usd": 1819.78
+      },
+      {
+        "month": "2024-01-01",
+        "orders": 1353,
+        "customers": 1340,
+        "units": 10204,
+        "revenue_usd": 2605671.44,
+        "profit_usd": 1455576.92,
+        "average_order_value_usd": 1925.85
+      },
+      {
+        "month": "2024-02-01",
+        "orders": 1749,
+        "customers": 1718,
+        "units": 13234,
+        "revenue_usd": 3311112.34,
+        "profit_usd": 1855570.55,
+        "average_order_value_usd": 1893.15
+      },
+      {
+        "month": "2024-03-01",
+        "orders": 884,
+        "customers": 877,
+        "units": 6696,
+        "revenue_usd": 1639757.06,
+        "profit_usd": 916687.0,
+        "average_order_value_usd": 1854.93
+      },
+      {
+        "month": "2024-04-01",
+        "orders": 246,
+        "customers": 246,
+        "units": 1869,
+        "revenue_usd": 464894.35,
+        "profit_usd": 263918.52,
+        "average_order_value_usd": 1889.81
+      }
+    ],
+    "channel_performance": [
+      {
+        "channel": "Physical",
+        "orders": 50648,
+        "customers": 36358,
+        "units": 382298,
+        "revenue_usd": 130959844.47,
+        "profit_usd": 73211823.37,
+        "profit_margin_pct": 55.9,
+        "average_order_value_usd": 2585.69,
+        "revenue_share_pct": 63.49
+      },
+      {
+        "channel": "Online",
+        "orders": 32482,
+        "customers": 25914,
+        "units": 246072,
+        "revenue_usd": 75313301.98,
+        "profit_usd": 42167780.66,
+        "profit_margin_pct": 55.99,
+        "average_order_value_usd": 2318.62,
+        "revenue_share_pct": 36.51
+      }
+    ],
+    "country_performance": [
+      {
+        "country": "United States",
+        "orders": 43531,
+        "customers": 24135,
+        "units": 328752,
+        "revenue_usd": 107038095.82,
+        "profit_usd": 59893377.58,
+        "profit_margin_pct": 55.96,
+        "average_order_value_usd": 2458.89
+      },
+      {
+        "country": "United Kingdom",
+        "orders": 8578,
+        "customers": 5839,
+        "units": 64750,
+        "revenue_usd": 28145186.58,
+        "profit_usd": 15697376.55,
+        "profit_margin_pct": 55.77,
+        "average_order_value_usd": 3281.09
+      },
+      {
+        "country": "Germany",
+        "orders": 8888,
+        "customers": 5079,
+        "units": 67403,
+        "revenue_usd": 23913840.45,
+        "profit_usd": 13399888.22,
+        "profit_margin_pct": 56.03,
+        "average_order_value_usd": 2690.58
+      },
+      {
+        "country": "Canada",
+        "orders": 8717,
+        "customers": 5108,
+        "units": 65764,
+        "revenue_usd": 16120816.9,
+        "profit_usd": 9029126.11,
+        "profit_margin_pct": 56.01,
+        "average_order_value_usd": 1849.35
+      },
+      {
+        "country": "Netherlands",
+        "orders": 3483,
+        "customers": 2207,
+        "units": 25974,
+        "revenue_usd": 9027189.28,
+        "profit_usd": 5069938.55,
+        "profit_margin_pct": 56.16,
+        "average_order_value_usd": 2591.79
+      },
+      {
+        "country": "Australia",
+        "orders": 4937,
+        "customers": 3566,
+        "units": 37868,
+        "revenue_usd": 8305408.09,
+        "profit_usd": 4628449.44,
+        "profit_margin_pct": 55.73,
+        "average_order_value_usd": 1682.28
+      },
+      {
+        "country": "France",
+        "orders": 2597,
+        "customers": 1823,
+        "units": 19849,
+        "revenue_usd": 7012911.83,
+        "profit_usd": 3930400.69,
+        "profit_margin_pct": 56.05,
+        "average_order_value_usd": 2700.39
+      },
+      {
+        "country": "Italy",
+        "orders": 2399,
+        "customers": 1730,
+        "units": 18010,
+        "revenue_usd": 6709697.5,
+        "profit_usd": 3731046.89,
+        "profit_margin_pct": 55.61,
+        "average_order_value_usd": 2796.87
+      }
+    ],
+    "category_performance": [
+      {
+        "category": "Computers",
+        "orders": 35865,
+        "customers": 27964,
+        "products": 606,
+        "units": 146332,
+        "revenue_usd": 91167799.21,
+        "profit_usd": 50992619.75,
+        "profit_margin_pct": 55.93,
+        "revenue_share_pct": 44.2
+      },
+      {
+        "category": "Cell phones",
+        "orders": 32842,
+        "customers": 26128,
+        "products": 285,
+        "units": 130795,
+        "revenue_usd": 32284538.21,
+        "profit_usd": 17382044.04,
+        "profit_margin_pct": 53.84,
+        "revenue_share_pct": 15.65
+      },
+      {
+        "category": "Home Appliances",
+        "orders": 15147,
+        "customers": 13653,
+        "products": 661,
+        "units": 53243,
+        "revenue_usd": 26512443.2,
+        "profit_usd": 14752179.99,
+        "profit_margin_pct": 55.64,
+        "revenue_share_pct": 12.85
+      },
+      {
+        "category": "TV and Video",
+        "orders": 12668,
+        "customers": 11598,
+        "products": 222,
+        "units": 43083,
+        "revenue_usd": 20227032.76,
+        "profit_usd": 11516450.3,
+        "profit_margin_pct": 56.94,
+        "revenue_share_pct": 9.81
+      },
+      {
+        "category": "Cameras and camcorders ",
+        "orders": 12304,
+        "customers": 11304,
+        "products": 372,
+        "units": 42452,
+        "revenue_usd": 18634290.97,
+        "profit_usd": 10809176.23,
+        "profit_margin_pct": 58.01,
+        "revenue_share_pct": 9.03
+      },
+      {
+        "category": "Music, Movies and Audio Books",
+        "orders": 26692,
+        "customers": 22191,
+        "products": 90,
+        "units": 101047,
+        "revenue_usd": 10463279.08,
+        "profit_usd": 6131890.63,
+        "profit_margin_pct": 58.6,
+        "revenue_share_pct": 5.07
+      },
+      {
+        "category": "Audio",
+        "orders": 13961,
+        "customers": 12702,
+        "products": 115,
+        "units": 47960,
+        "revenue_usd": 5312510.05,
+        "profit_usd": 2921615.23,
+        "profit_margin_pct": 55.0,
+        "revenue_share_pct": 2.58
+      },
+      {
+        "category": "Games and Toys",
+        "orders": 17969,
+        "customers": 15855,
+        "products": 166,
+        "units": 63458,
+        "revenue_usd": 1671252.98,
+        "profit_usd": 873627.85,
+        "profit_margin_pct": 52.27,
+        "revenue_share_pct": 0.81
+      }
+    ],
+    "top_products": [
+      {
+        "productkey": 438,
+        "productname": "WWI Desktop PC2.33 X2330 Silver",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 406,
+        "units": 1390,
+        "revenue_usd": 1953212.73,
+        "profit_usd": 1263121.66,
+        "profit_margin_pct": 64.67
+      },
+      {
+        "productkey": 422,
+        "productname": "Adventure Works Desktop PC2.33 XD233 Black",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 435,
+        "units": 1306,
+        "revenue_usd": 1901762.98,
+        "profit_usd": 1234068.85,
+        "profit_margin_pct": 64.89
+      },
+      {
+        "productkey": 433,
+        "productname": "Adventure Works Desktop PC2.33 XD233 White",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 389,
+        "units": 1282,
+        "revenue_usd": 1866995.72,
+        "profit_usd": 1208648.96,
+        "profit_margin_pct": 64.74
+      },
+      {
+        "productkey": 416,
+        "productname": "Adventure Works Desktop PC2.33 XD233 Silver",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 383,
+        "units": 1234,
+        "revenue_usd": 1785310.29,
+        "profit_usd": 1156643.51,
+        "profit_margin_pct": 64.79
+      },
+      {
+        "productkey": 428,
+        "productname": "Adventure Works Desktop PC2.33 XD233 Brown",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 415,
+        "units": 1171,
+        "revenue_usd": 1767357.63,
+        "profit_usd": 1148010.9,
+        "profit_margin_pct": 64.96
+      },
+      {
+        "productkey": 450,
+        "productname": "WWI Desktop PC2.33 X2330 Brown",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 406,
+        "units": 1296,
+        "revenue_usd": 1765305.59,
+        "profit_usd": 1145473.74,
+        "profit_margin_pct": 64.89
+      },
+      {
+        "productkey": 455,
+        "productname": "WWI Desktop PC2.33 X2330 White",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 389,
+        "units": 1229,
+        "revenue_usd": 1717215.96,
+        "profit_usd": 1110122.84,
+        "profit_margin_pct": 64.65
+      },
+      {
+        "productkey": 444,
+        "productname": "WWI Desktop PC2.33 X2330 Black",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 388,
+        "units": 1188,
+        "revenue_usd": 1665464.65,
+        "profit_usd": 1080312.85,
+        "profit_margin_pct": 64.87
+      },
+      {
+        "productkey": 423,
+        "productname": "Adventure Works Desktop PC2.30 MD230 Black",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 392,
+        "units": 1292,
+        "revenue_usd": 1200727.88,
+        "profit_usd": 612683.25,
+        "profit_margin_pct": 51.03
+      },
+      {
+        "productkey": 147,
+        "productname": "Adventure Works 52\" LCD HDTV X590 White",
+        "brand": "Adventure Works",
+        "category": "TV and Video",
+        "orders": 148,
+        "units": 465,
+        "revenue_usd": 1187678.09,
+        "profit_usd": 767702.67,
+        "profit_margin_pct": 64.64
+      },
+      {
+        "productkey": 146,
+        "productname": "Adventure Works 52\" LCD HDTV X590 Black",
+        "brand": "Adventure Works",
+        "category": "TV and Video",
+        "orders": 137,
+        "units": 447,
+        "revenue_usd": 1175121.62,
+        "profit_usd": 756980.27,
+        "profit_margin_pct": 64.42
+      },
+      {
+        "productkey": 429,
+        "productname": "Adventure Works Desktop PC2.30 MD230 Brown",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 401,
+        "units": 1291,
+        "revenue_usd": 1174703.42,
+        "profit_usd": 602440.44,
+        "profit_margin_pct": 51.28
+      },
+      {
+        "productkey": 434,
+        "productname": "Adventure Works Desktop PC2.30 MD230 White",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 403,
+        "units": 1276,
+        "revenue_usd": 1145762.62,
+        "profit_usd": 581436.17,
+        "profit_margin_pct": 50.75
+      },
+      {
+        "productkey": 417,
+        "productname": "Adventure Works Desktop PC2.30 MD230 Silver",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 395,
+        "units": 1206,
+        "revenue_usd": 1103632.15,
+        "profit_usd": 564518.26,
+        "profit_margin_pct": 51.15
+      },
+      {
+        "productkey": 145,
+        "productname": "Adventure Works 52\" LCD HDTV X590 Silver",
+        "brand": "Adventure Works",
+        "category": "TV and Video",
+        "orders": 130,
+        "units": 440,
+        "revenue_usd": 1098691.19,
+        "profit_usd": 706910.8,
+        "profit_margin_pct": 64.34
+      },
+      {
+        "productkey": 451,
+        "productname": "WWI Desktop PC2.30 M2300 Silver",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 380,
+        "units": 1225,
+        "revenue_usd": 1083802.69,
+        "profit_usd": 549879.86,
+        "profit_margin_pct": 50.74
+      },
+      {
+        "productkey": 456,
+        "productname": "WWI Desktop PC2.30 M2300 White",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 396,
+        "units": 1282,
+        "revenue_usd": 1073208.26,
+        "profit_usd": 545780.3,
+        "profit_margin_pct": 50.86
+      },
+      {
+        "productkey": 437,
+        "productname": "Adventure Works Desktop PC1.80 ED182 White",
+        "brand": "Adventure Works",
+        "category": "Computers",
+        "orders": 419,
+        "units": 1360,
+        "revenue_usd": 1050703.63,
+        "profit_usd": 483326.42,
+        "profit_margin_pct": 46.0
+      },
+      {
+        "productkey": 445,
+        "productname": "WWI Desktop PC2.30 M2300 Black",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 375,
+        "units": 1177,
+        "revenue_usd": 1031209.13,
+        "profit_usd": 531283.39,
+        "profit_margin_pct": 51.52
+      },
+      {
+        "productkey": 439,
+        "productname": "WWI Desktop PC2.30 M2300 Brown",
+        "brand": "Wide World Importers",
+        "category": "Computers",
+        "orders": 390,
+        "units": 1226,
+        "revenue_usd": 1025439.48,
+        "profit_usd": 524005.18,
+        "profit_margin_pct": 51.1
+      }
+    ],
+    "customer_concentration": [
+      {
+        "customer_group": "Top 10%",
+        "customers": 4949,
+        "revenue_usd": 80037993.47,
+        "revenue_share_pct": 38.8
+      },
+      {
+        "customer_group": "Next 10%",
+        "customers": 4949,
+        "revenue_usd": 40503982.2,
+        "revenue_share_pct": 19.64
+      },
+      {
+        "customer_group": "Middle 30%",
+        "customers": 14846,
+        "revenue_usd": 62000797.01,
+        "revenue_share_pct": 30.06
+      },
+      {
+        "customer_group": "Bottom 50%",
+        "customers": 24743,
+        "revenue_usd": 23730373.78,
+        "revenue_share_pct": 11.5
+      }
+    ],
+    "delivery_performance": [
+      {
+        "channel": "Online",
+        "orders": 32482,
+        "average_delivery_days": 3.34,
+        "median_delivery_days": 3.0,
+        "maximum_delivery_days": 19,
+        "same_day_line_pct": 0.0
+      },
+      {
+        "channel": "Physical",
+        "orders": 50648,
+        "average_delivery_days": 0.0,
+        "median_delivery_days": 0.0,
+        "maximum_delivery_days": 0,
+        "same_day_line_pct": 100.0
+      }
+    ],
+    "discount_analysis": [
+      {
+        "discount_band": "No discount",
+        "order_lines": 77533,
+        "orders": 51888,
+        "average_discount_pct": 0.0,
+        "revenue_usd": 84004642.45,
+        "profit_usd": 49139901.4,
+        "profit_margin_pct": 58.5
+      },
+      {
+        "discount_band": "0-5%",
+        "order_lines": 13620,
+        "orders": 12604,
+        "average_discount_pct": 2.66,
+        "revenue_usd": 14363518.29,
+        "profit_usd": 8240123.07,
+        "profit_margin_pct": 57.37
+      },
+      {
+        "discount_band": "5-10%",
+        "order_lines": 40639,
+        "orders": 32522,
+        "average_discount_pct": 8.12,
+        "revenue_usd": 42347394.88,
+        "profit_usd": 23316130.29,
+        "profit_margin_pct": 55.06
+      },
+      {
+        "discount_band": "10-15%",
+        "order_lines": 68081,
+        "orders": 47654,
+        "average_discount_pct": 12.01,
+        "revenue_usd": 65557590.83,
+        "profit_usd": 34683449.28,
+        "profit_margin_pct": 52.91
+      }
+    ],
+    "repeat_customer_summary": [
+      {
+        "customer_type": "One-time",
+        "customers": 27541,
+        "average_lifetime_orders": 1.0,
+        "average_relationship_days": 0.0
+      },
+      {
+        "customer_type": "2-3 orders",
+        "customers": 19314,
+        "average_lifetime_orders": 2.28,
+        "average_relationship_days": 1086.29
+      },
+      {
+        "customer_type": "4-6 orders",
+        "customers": 2577,
+        "average_lifetime_orders": 4.33,
+        "average_relationship_days": 1805.62
+      },
+      {
+        "customer_type": "7+ orders",
+        "customers": 55,
+        "average_lifetime_orders": 7.35,
+        "average_relationship_days": 2158.89
+      }
+    ]
+  }
+}

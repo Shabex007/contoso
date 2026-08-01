@@ -21,4 +21,8 @@ DB_CONFIG = {
 
 SQL_DIR = BASE_DIR / "sql"
 REPORTS_DIR = BASE_DIR / "reports"
-REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+PHASE_1_REPORTS_DIR = REPORTS_DIR / "phase_1"
+PHASE_2_REPORTS_DIR = REPORTS_DIR / "phase_2"
+
+for directory in (REPORTS_DIR, PHASE_1_REPORTS_DIR, PHASE_2_REPORTS_DIR):
+    directory.mkdir(parents=True, exist_ok=True)

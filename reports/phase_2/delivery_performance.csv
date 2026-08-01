@@ -1,0 +1,3 @@
+channel,orders,average_delivery_days,median_delivery_days,maximum_delivery_days,same_day_line_pct
+Online,32482,3.34,3.0,19,0.0
+Physical,50648,0.0,0.0,0,100.0

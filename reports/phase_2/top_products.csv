@@ -1,0 +1,21 @@
+productkey,productname,brand,category,orders,units,revenue_usd,profit_usd,profit_margin_pct
+438,WWI Desktop PC2.33 X2330 Silver,Wide World Importers,Computers,406,1390,1953212.73,1263121.66,64.67
+422,Adventure Works Desktop PC2.33 XD233 Black,Adventure Works,Computers,435,1306,1901762.98,1234068.85,64.89
+433,Adventure Works Desktop PC2.33 XD233 White,Adventure Works,Computers,389,1282,1866995.72,1208648.96,64.74
+416,Adventure Works Desktop PC2.33 XD233 Silver,Adventure Works,Computers,383,1234,1785310.29,1156643.51,64.79
+428,Adventure Works Desktop PC2.33 XD233 Brown,Adventure Works,Computers,415,1171,1767357.63,1148010.9,64.96
+450,WWI Desktop PC2.33 X2330 Brown,Wide World Importers,Computers,406,1296,1765305.59,1145473.74,64.89
+455,WWI Desktop PC2.33 X2330 White,Wide World Importers,Computers,389,1229,1717215.96,1110122.84,64.65
+444,WWI Desktop PC2.33 X2330 Black,Wide World Importers,Computers,388,1188,1665464.65,1080312.85,64.87
+423,Adventure Works Desktop PC2.30 MD230 Black,Adventure Works,Computers,392,1292,1200727.88,612683.25,51.03
+147,"Adventure Works 52"" LCD HDTV X590 White",Adventure Works,TV and Video,148,465,1187678.09,767702.67,64.64
+146,"Adventure Works 52"" LCD HDTV X590 Black",Adventure Works,TV and Video,137,447,1175121.62,756980.27,64.42
+429,Adventure Works Desktop PC2.30 MD230 Brown,Adventure Works,Computers,401,1291,1174703.42,602440.44,51.28
+434,Adventure Works Desktop PC2.30 MD230 White,Adventure Works,Computers,403,1276,1145762.62,581436.17,50.75
+417,Adventure Works Desktop PC2.30 MD230 Silver,Adventure Works,Computers,395,1206,1103632.15,564518.26,51.15
+145,"Adventure Works 52"" LCD HDTV X590 Silver",Adventure Works,TV and Video,130,440,1098691.19,706910.8,64.34
+451,WWI Desktop PC2.30 M2300 Silver,Wide World Importers,Computers,380,1225,1083802.69,549879.86,50.74
+456,WWI Desktop PC2.30 M2300 White,Wide World Importers,Computers,396,1282,1073208.26,545780.3,50.86
+437,Adventure Works Desktop PC1.80 ED182 White,Adventure Works,Computers,419,1360,1050703.63,483326.42,46.0
+445,WWI Desktop PC2.30 M2300 Black,Wide World Importers,Computers,375,1177,1031209.13,531283.39,51.52
+439,WWI Desktop PC2.30 M2300 Brown,Wide World Importers,Computers,390,1226,1025439.48,524005.18,51.1

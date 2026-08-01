@@ -1,21 +1,38 @@
 # Contoso Customer Intelligence & Retention System
 
 A clean, beginner-readable data science project built on a relational Contoso
-retail database. The project will progress from PostgreSQL validation and SQL
+retail database. The project progresses from PostgreSQL validation and SQL
 analytics to Pandas/NumPy analysis, customer segmentation, churn prediction,
 and an interactive dashboard.
 
-## Current milestone: Phase 1 — Database Understanding and Validation
+## Project structure
 
-Phase 1 answers five questions:
+```text
+contoso-customer-intelligence/
+├── scripts/                 # Executable phase entry points
+├── src/                     # Reusable Python configuration and database code
+├── sql/                     # Four ordered SQL deliverables; no subfolders
+├── reports/
+│   ├── phase_1/             # Database audit outputs
+│   └── phase_2/             # Business-analysis outputs
+├── notebooks/               # Added in later analytical phases
+├── models/                  # Added when models are trained
+├── outputs/                 # Final scored datasets
+├── tests/                   # Automated tests added progressively
+├── .env.example
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
 
-1. Are the six source tables present and correctly related?
-2. What is the actual scale and date coverage of the database?
-3. Are primary and foreign keys trustworthy?
-4. Are sales, customer, product, store, date, and currency values plausible?
-5. What assumptions must be documented before feature engineering?
+The convention remains consistent throughout the project:
 
-### Source schema
+- `scripts/run_phase<number>_<task>.py` contains commands that users execute.
+- `src/` contains reusable project logic.
+- `sql/01_...sql` through `sql/04_...sql` remain in one flat SQL directory.
+- `reports/phase_<number>/` contains all generated outputs for that phase.
+
+## Source schema
 
 | Table | Grain | Role |
 |---|---|---|
@@ -31,16 +48,16 @@ multiple rows. `storekey = 999999` represents the online channel.
 
 ## Setup
 
-### 1. Restore the PostgreSQL dump
+### 1. Restore PostgreSQL
 
-Create a database named `contoso`, then restore your SQL dump using pgAdmin or:
+Create a database named `contoso`, then restore the SQL dump using pgAdmin or:
 
 ```bash
 createdb -U postgres contoso
 psql -U postgres -d contoso -f path/to/contoso.sql
 ```
 
-### 2. Create the environment
+### 2. Create the Python environment
 
 ```bash
 python -m venv .venv
@@ -77,48 +94,112 @@ DB_PASSWORD=your_password
 DB_SCHEMA=public
 ```
 
-### 4. Run the complete SQL audit
+Never commit `.env`.
 
-Open `sql/01_database_checks.sql` in pgAdmin or another SQL client and execute
-it section by section. This is the main learning deliverable because each check
-is visible and explainable.
+# Phase 1 — Database Understanding and Validation
 
-### 5. Generate the compact audit report
+Phase 1 validates schema integrity, row counts, date coverage, foreign keys,
+sales values, channels, and currencies.
 
-From the project root:
+Run the complete learning-oriented SQL audit:
+
+```text
+sql/01_database_checks.sql
+```
+
+Generate the compact reports from the project root:
 
 ```bash
-python -m src.run_phase1_audit
+python -m scripts.run_phase1_audit
 ```
 
 Generated files:
 
 ```text
-reports/phase1_database_audit.md
-reports/phase1_database_audit.json
+reports/phase_1/database_audit.md
+reports/phase_1/database_audit.json
 ```
 
-## How to interpret the checks
+## Phase 1 result
 
-- Primary-key duplicate groups should be zero.
-- Foreign-key orphan counts should be zero.
-- Quantities and exchange rates must be positive.
-- Prices and costs should not be negative.
-- Delivery dates should not precede order dates.
-- Loss-making sales lines are warnings, not necessarily errors.
-- Missing `closedate` is expected for active stores.
-- Missing `squaremeters` is expected for the online store.
-- Currency comparison assumes `sales.exchangerate` is the USD-to-local rate,
-  which must be confirmed from the returned audit results.
+The completed audit passed with no critical structural or numeric integrity
+issues. It identified 199,873 order lines, 83,130 orders, and 49,487 purchasing
+customers across January 1, 2015 through April 20, 2024.
 
-## Phase 1 completion criteria
+# Phase 2 — Business SQL Analysis
 
-Phase 1 is complete when:
+Phase 2 answers practical retail questions using PostgreSQL joins, CTEs,
+conditional aggregation, date functions, and window functions.
 
-- The database restores successfully.
-- All six expected tables exist.
-- Row counts and date range are recorded.
-- Primary/foreign-key checks are reviewed.
-- Data-quality exceptions are documented.
-- Revenue, cost, profit, channel, and currency definitions are confirmed.
-- A snapshot strategy can be designed for leakage-safe churn modelling.
+It covers:
+
+1. Executive revenue and profitability summary
+2. Yearly and monthly performance
+3. Online versus physical channels
+4. Customer-country performance
+5. Product category and top-product performance
+6. Physical-store performance
+7. Customer revenue concentration
+8. Delivery performance
+9. Discount behaviour
+10. Repeat-customer behaviour
+
+## Currency convention
+
+Sales occur in USD, EUR, GBP, CAD, and AUD. Cross-country monetary KPIs must not
+sum local-currency values directly. Phase 2 converts them to USD using:
+
+```text
+amount_usd = amount_local / exchangerate
+```
+
+Revenue, cost, profit, margin, and average-order-value outputs are therefore
+comparable across countries.
+
+## Run Phase 2 manually
+
+Open the following file in pgAdmin and execute each numbered section:
+
+```text
+sql/03_business_analysis.sql
+```
+
+## Generate Phase 2 reports
+
+From the project root:
+
+```bash
+python -m scripts.run_phase2_analysis
+```
+
+Generated files include:
+
+```text
+reports/phase_2/business_analysis.md
+reports/phase_2/business_analysis.json
+reports/phase_2/executive_summary.csv
+reports/phase_2/yearly_performance.csv
+reports/phase_2/monthly_trend.csv
+reports/phase_2/channel_performance.csv
+reports/phase_2/country_performance.csv
+reports/phase_2/category_performance.csv
+reports/phase_2/top_products.csv
+reports/phase_2/physical_store_performance.csv
+reports/phase_2/customer_concentration.csv
+reports/phase_2/delivery_performance.csv
+reports/phase_2/discount_analysis.csv
+reports/phase_2/repeat_customer_summary.csv
+```
+
+## Important reporting rule
+
+The dataset ends on April 20, 2024. All 2024 results must be labelled as
+**2024 YTD through April 20**, not compared as though 2024 were a complete year.
+
+
+## SQL editor dialect
+
+Configure the SQL extension or database connection to use the **PostgreSQL**
+dialect. The SQL files use PostgreSQL features such as `FILTER`, `PERCENTILE_CONT`,
+and `LIMIT`. The files use standard `CAST(... AS numeric)` syntax to reduce false
+parser errors in generic SQL editor extensions.
