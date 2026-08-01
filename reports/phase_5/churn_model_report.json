@@ -1,0 +1,309 @@
+{
+  "status": "REVIEW",
+  "generated_at": "2026-08-01T17:53:24+05:30",
+  "issues": [
+    "Best model ROC-AUC is below 0.60."
+  ],
+  "dataset": {
+    "customers": 14557,
+    "target_rate": 0.8920794119667514,
+    "model_features": [
+      "age",
+      "recency_days",
+      "frequency",
+      "monetary_value_usd",
+      "total_profit_usd",
+      "profit_margin_pct",
+      "average_order_value_usd",
+      "total_units",
+      "average_units_per_order",
+      "unique_products",
+      "unique_categories",
+      "unique_brands",
+      "customer_tenure_days",
+      "average_days_between_orders",
+      "average_delivery_days",
+      "average_discount_pct",
+      "online_order_ratio",
+      "country",
+      "gender"
+    ],
+    "excluded_leakage_columns": [
+      "first_order_date",
+      "last_order_date",
+      "outcome_orders",
+      "outcome_revenue_usd",
+      "physical_order_ratio"
+    ]
+  },
+  "selected_model": {
+    "name": "logistic_regression",
+    "threshold": 0.5130380555379574,
+    "accuracy": 0.49230769230769234,
+    "balanced_accuracy": 0.575645085579094,
+    "precision": 0.9241964827167981,
+    "recall": 0.46935632891900214,
+    "f1_score": 0.6225490196078431,
+    "roc_auc": 0.5795343676018027,
+    "pr_auc": 0.9145177363343031
+  },
+  "model_comparison": [
+    {
+      "model": "logistic_regression",
+      "threshold": 0.5130380555379574,
+      "accuracy": 0.49230769230769234,
+      "balanced_accuracy": 0.575645085579094,
+      "precision": 0.9241964827167981,
+      "recall": 0.46935632891900214,
+      "f1_score": 0.6225490196078431,
+      "roc_auc": 0.5795343676018027,
+      "pr_auc": 0.9145177363343031
+    },
+    {
+      "model": "random_forest",
+      "threshold": 0.6017000962135136,
+      "accuracy": 0.5557692307692308,
+      "balanced_accuracy": 0.5463563547796322,
+      "precision": 0.9083166332665331,
+      "recall": 0.5583615645210964,
+      "f1_score": 0.6915887850467289,
+      "roc_auc": 0.5431171149567697,
+      "pr_auc": 0.9053770038775905
+    }
+  ],
+  "data_split": [
+    {
+      "split": "train",
+      "customers": 10917,
+      "churned": 9739,
+      "returned": 1178,
+      "churn_rate_pct": 89.21
+    },
+    {
+      "split": "test",
+      "customers": 3640,
+      "churned": 3247,
+      "returned": 393,
+      "churn_rate_pct": 89.2
+    }
+  ],
+  "confusion_matrices": [
+    {
+      "model": "logistic_regression",
+      "true_returned": 268,
+      "false_churn": 125,
+      "missed_churn": 1723,
+      "true_churn": 1524
+    },
+    {
+      "model": "random_forest",
+      "true_returned": 210,
+      "false_churn": 183,
+      "missed_churn": 1434,
+      "true_churn": 1813
+    }
+  ],
+  "classification_reports": {
+    "logistic_regression": {
+      "0": {
+        "precision": 0.13460572576594676,
+        "recall": 0.6819338422391857,
+        "f1-score": 0.22483221476510068,
+        "support": 393.0
+      },
+      "1": {
+        "precision": 0.9241964827167981,
+        "recall": 0.46935632891900214,
+        "f1-score": 0.6225490196078431,
+        "support": 3247.0
+      },
+      "accuracy": 0.49230769230769234,
+      "macro avg": {
+        "precision": 0.5294011042413724,
+        "recall": 0.575645085579094,
+        "f1-score": 0.42369061718647194,
+        "support": 3640.0
+      },
+      "weighted avg": {
+        "precision": 0.838946711430621,
+        "recall": 0.49230769230769234,
+        "f1-score": 0.5796087162278438,
+        "support": 3640.0
+      }
+    },
+    "random_forest": {
+      "0": {
+        "precision": 0.12773722627737227,
+        "recall": 0.5343511450381679,
+        "f1-score": 0.20618556701030927,
+        "support": 393.0
+      },
+      "1": {
+        "precision": 0.9083166332665331,
+        "recall": 0.5583615645210964,
+        "f1-score": 0.6915887850467289,
+        "support": 3247.0
+      },
+      "accuracy": 0.5557692307692308,
+      "macro avg": {
+        "precision": 0.5180269297719526,
+        "recall": 0.5463563547796322,
+        "f1-score": 0.44888717602851913,
+        "support": 3640.0
+      },
+      "weighted avg": {
+        "precision": 0.8240397906987473,
+        "recall": 0.5557692307692308,
+        "f1-score": 0.6391812398026869,
+        "support": 3640.0
+      }
+    }
+  },
+  "top_features": [
+    {
+      "feature": "country_United Kingdom",
+      "value": 0.6654627208645199,
+      "absolute_value": 0.6654627208645199,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "country_Germany",
+      "value": -0.5474161161291751,
+      "absolute_value": 0.5474161161291751,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "country_Netherlands",
+      "value": -0.4135544406138436,
+      "absolute_value": 0.4135544406138436,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "country_Italy",
+      "value": 0.34779102113821775,
+      "absolute_value": 0.34779102113821775,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "country_France",
+      "value": 0.2942749166270556,
+      "absolute_value": 0.2942749166270556,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "country_Canada",
+      "value": -0.28510736510606954,
+      "absolute_value": 0.28510736510606954,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "total_profit_usd",
+      "value": -0.24123941784889527,
+      "absolute_value": 0.24123941784889527,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "total_units",
+      "value": 0.23881090324215185,
+      "absolute_value": 0.23881090324215185,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "monetary_value_usd",
+      "value": 0.20728468050858045,
+      "absolute_value": 0.20728468050858045,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "unique_products",
+      "value": -0.1810610689943919,
+      "absolute_value": 0.1810610689943919,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "average_units_per_order",
+      "value": -0.09393577809642788,
+      "absolute_value": 0.09393577809642788,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "country_Australia",
+      "value": 0.08969759625882867,
+      "absolute_value": 0.08969759625882867,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "customer_tenure_days",
+      "value": -0.08748553665292831,
+      "absolute_value": 0.08748553665292831,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "average_days_between_orders",
+      "value": 0.07117908736301855,
+      "absolute_value": 0.07117908736301855,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "profit_margin_pct",
+      "value": 0.06800463498421482,
+      "absolute_value": 0.06800463498421482,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "country_United States",
+      "value": -0.062268357022647304,
+      "absolute_value": 0.062268357022647304,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "frequency",
+      "value": -0.05546029139698567,
+      "absolute_value": 0.05546029139698567,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "average_discount_pct",
+      "value": 0.0500152863370845,
+      "absolute_value": 0.0500152863370845,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "gender_male",
+      "value": 0.04398882449761726,
+      "absolute_value": 0.04398882449761726,
+      "measure": "coefficient"
+    },
+    {
+      "feature": "online_order_ratio",
+      "value": 0.037558967870573896,
+      "absolute_value": 0.037558967870573896,
+      "measure": "coefficient"
+    }
+  ],
+  "risk_tiers": [
+    {
+      "risk_tier": "Medium",
+      "customers": 7557
+    },
+    {
+      "risk_tier": "Low",
+      "customers": 6598
+    },
+    {
+      "risk_tier": "High",
+      "customers": 402
+    }
+  ],
+  "artifacts": {
+    "model": "models/churn_model.joblib",
+    "scores": "reports/phase_5/customer_churn_scores.csv",
+    "figures": [
+      "reports/phase_5/figures/01_model_comparison.png",
+      "reports/phase_5/figures/02_roc_curves.png",
+      "reports/phase_5/figures/03_precision_recall_curves.png",
+      "reports/phase_5/figures/04_confusion_matrix.png",
+      "reports/phase_5/figures/05_feature_importance.png"
+    ]
+  }
+}
