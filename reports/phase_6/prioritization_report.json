@@ -1,0 +1,433 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-08-01T18:08:50+05:30",
+  "issues": [],
+  "customers": 14557,
+  "configuration": {
+    "churn_weight": 0.4,
+    "value_weight": 0.4,
+    "profit_weight": 0.2,
+    "critical_threshold": 0.75,
+    "high_threshold": 0.6,
+    "medium_threshold": 0.4
+  },
+  "priority_summary": [
+    {
+      "priority_tier": "Critical",
+      "customers": 1289,
+      "average_priority_score": 82.23,
+      "average_churn_probability": 0.61,
+      "average_customer_value_score": 79.52,
+      "historical_revenue_usd": 15498430.36,
+      "historical_profit_usd": 8864573.63,
+      "customer_share_pct": 8.85
+    },
+    {
+      "priority_tier": "High",
+      "customers": 3048,
+      "average_priority_score": 66.66,
+      "average_churn_probability": 0.54,
+      "average_customer_value_score": 69.24,
+      "historical_revenue_usd": 24298277.98,
+      "historical_profit_usd": 13833896.73,
+      "customer_share_pct": 20.94
+    },
+    {
+      "priority_tier": "Medium",
+      "customers": 5877,
+      "average_priority_score": 49.8,
+      "average_churn_probability": 0.51,
+      "average_customer_value_score": 50.33,
+      "historical_revenue_usd": 22739300.58,
+      "historical_profit_usd": 12507900.98,
+      "customer_share_pct": 40.37
+    },
+    {
+      "priority_tier": "Low",
+      "customers": 4343,
+      "average_priority_score": 29.03,
+      "average_churn_probability": 0.47,
+      "average_customer_value_score": 27.3,
+      "historical_revenue_usd": 4732891.6,
+      "historical_profit_usd": 2454898.48,
+      "customer_share_pct": 29.83
+    }
+  ],
+  "action_summary": [
+    {
+      "segment": "Champions",
+      "priority_tier": "High",
+      "recommended_action": "Premium loyalty incentive",
+      "customers": 1784,
+      "average_priority_score": 67.02,
+      "average_churn_probability": 0.5,
+      "historical_revenue_usd": 18913179.67
+    },
+    {
+      "segment": "At Risk",
+      "priority_tier": "Medium",
+      "recommended_action": "Standard lifecycle marketing",
+      "customers": 1745,
+      "average_priority_score": 49.19,
+      "average_churn_probability": 0.55,
+      "historical_revenue_usd": 3590023.05
+    },
+    {
+      "segment": "Champions",
+      "priority_tier": "Medium",
+      "recommended_action": "Targeted retention message",
+      "customers": 1736,
+      "average_priority_score": 52.39,
+      "average_churn_probability": 0.43,
+      "historical_revenue_usd": 13224917.26
+    },
+    {
+      "segment": "Promising",
+      "priority_tier": "Medium",
+      "recommended_action": "Cross-sell and loyalty nurture",
+      "customers": 1597,
+      "average_priority_score": 49.38,
+      "average_churn_probability": 0.53,
+      "historical_revenue_usd": 4073912.93
+    },
+    {
+      "segment": "Promising",
+      "priority_tier": "Low",
+      "recommended_action": "Monitor \u2014 no immediate intervention",
+      "customers": 1381,
+      "average_priority_score": 30.6,
+      "average_churn_probability": 0.45,
+      "historical_revenue_usd": 2089411.58
+    },
+    {
+      "segment": "At Risk",
+      "priority_tier": "Low",
+      "recommended_action": "Monitor \u2014 no immediate intervention",
+      "customers": 1170,
+      "average_priority_score": 30.64,
+      "average_churn_probability": 0.45,
+      "historical_revenue_usd": 1817587.48
+    },
+    {
+      "segment": "Champions",
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach",
+      "customers": 1079,
+      "average_priority_score": 82.86,
+      "average_churn_probability": 0.6,
+      "historical_revenue_usd": 13849528.3
+    },
+    {
+      "segment": "Low Engagement",
+      "priority_tier": "Low",
+      "recommended_action": "Monitor \u2014 no immediate intervention",
+      "customers": 974,
+      "average_priority_score": 19.61,
+      "average_churn_probability": 0.47,
+      "historical_revenue_usd": 217176.72
+    },
+    {
+      "segment": "At Risk",
+      "priority_tier": "High",
+      "recommended_action": "Targeted win-back campaign",
+      "customers": 736,
+      "average_priority_score": 66.02,
+      "average_churn_probability": 0.59,
+      "historical_revenue_usd": 3191156.62
+    },
+    {
+      "segment": "Low Engagement",
+      "priority_tier": "Low",
+      "recommended_action": "Low-cost re-engagement campaign",
+      "customers": 644,
+      "average_priority_score": 34.97,
+      "average_churn_probability": 0.55,
+      "historical_revenue_usd": 118912.32
+    },
+    {
+      "segment": "Promising",
+      "priority_tier": "High",
+      "recommended_action": "Cross-sell and loyalty nurture",
+      "customers": 528,
+      "average_priority_score": 66.34,
+      "average_churn_probability": 0.6,
+      "historical_revenue_usd": 2193941.69
+    },
+    {
+      "segment": "Low Engagement",
+      "priority_tier": "Medium",
+      "recommended_action": "Low-cost re-engagement campaign",
+      "customers": 413,
+      "average_priority_score": 43.44,
+      "average_churn_probability": 0.64,
+      "historical_revenue_usd": 126531.99
+    },
+    {
+      "segment": "At Risk",
+      "priority_tier": "Medium",
+      "recommended_action": "Targeted retention message",
+      "customers": 194,
+      "average_priority_score": 50.74,
+      "average_churn_probability": 0.45,
+      "historical_revenue_usd": 1201799.82
+    },
+    {
+      "segment": "Champions",
+      "priority_tier": "Medium",
+      "recommended_action": "Standard lifecycle marketing",
+      "customers": 192,
+      "average_priority_score": 48.12,
+      "average_churn_probability": 0.49,
+      "historical_revenue_usd": 522115.53
+    },
+    {
+      "segment": "Champions",
+      "priority_tier": "Low",
+      "recommended_action": "Monitor \u2014 no immediate intervention",
+      "customers": 174,
+      "average_priority_score": 36.36,
+      "average_churn_probability": 0.39,
+      "historical_revenue_usd": 489803.5
+    },
+    {
+      "segment": "At Risk",
+      "priority_tier": "Critical",
+      "recommended_action": "Priority win-back offer",
+      "customers": 119,
+      "average_priority_score": 79.07,
+      "average_churn_probability": 0.65,
+      "historical_revenue_usd": 957696.44
+    },
+    {
+      "segment": "Promising",
+      "priority_tier": "Critical",
+      "recommended_action": "Priority win-back offer",
+      "customers": 91,
+      "average_priority_score": 78.87,
+      "average_churn_probability": 0.66,
+      "historical_revenue_usd": 691205.62
+    }
+  ],
+  "top_customers": [
+    {
+      "customerkey": 969134,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.7258400259206269,
+      "customer_value_score": 95.2,
+      "profit_score": 96.9,
+      "priority_score": 97.2,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1064574,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.7364495999547372,
+      "customer_value_score": 93.25,
+      "profit_score": 98.58,
+      "priority_score": 96.91,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1123496,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6727669976328692,
+      "customer_value_score": 97.56,
+      "profit_score": 99.76,
+      "priority_score": 96.43,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 724557,
+      "country": "Italy",
+      "segment": "Champions",
+      "churn_probability": 0.6699272585654966,
+      "customer_value_score": 97.17,
+      "profit_score": 98.61,
+      "priority_score": 95.94,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 986446,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6703676929256066,
+      "customer_value_score": 96.42,
+      "profit_score": 99.75,
+      "priority_score": 95.89,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1195878,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6844150307033278,
+      "customer_value_score": 95.36,
+      "profit_score": 98.18,
+      "priority_score": 95.82,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1090266,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6803657675803775,
+      "customer_value_score": 95.62,
+      "profit_score": 98.69,
+      "priority_score": 95.81,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1112778,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6827280341575184,
+      "customer_value_score": 95.94,
+      "profit_score": 96.7,
+      "priority_score": 95.67,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 999924,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.708446339455427,
+      "customer_value_score": 92.15,
+      "profit_score": 96.61,
+      "priority_score": 95.42,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 913130,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6617201621495262,
+      "customer_value_score": 96.09,
+      "profit_score": 98.49,
+      "priority_score": 95.18,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1082772,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.7168963922033796,
+      "customer_value_score": 92.36,
+      "profit_score": 93.34,
+      "priority_score": 95.12,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1007645,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6707822589424443,
+      "customer_value_score": 95.77,
+      "profit_score": 96.88,
+      "priority_score": 95.07,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 913526,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6655897810553127,
+      "customer_value_score": 94.77,
+      "profit_score": 99.67,
+      "priority_score": 95.05,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1197351,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6851998331169369,
+      "customer_value_score": 93.2,
+      "profit_score": 98.2,
+      "priority_score": 95.0,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 677949,
+      "country": "France",
+      "segment": "Champions",
+      "churn_probability": 0.6302335011392521,
+      "customer_value_score": 97.38,
+      "profit_score": 99.55,
+      "priority_score": 94.95,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 1105107,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6425873080607473,
+      "customer_value_score": 96.9,
+      "profit_score": 98.71,
+      "priority_score": 94.95,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 912671,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.623804884645188,
+      "customer_value_score": 97.76,
+      "profit_score": 99.57,
+      "priority_score": 94.83,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 952399,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.7010851649283569,
+      "customer_value_score": 92.33,
+      "profit_score": 94.68,
+      "priority_score": 94.8,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 991097,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6402287092667364,
+      "customer_value_score": 96.2,
+      "profit_score": 99.55,
+      "priority_score": 94.78,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    },
+    {
+      "customerkey": 922567,
+      "country": "United Kingdom",
+      "segment": "Champions",
+      "churn_probability": 0.6216428995023726,
+      "customer_value_score": 97.91,
+      "profit_score": 99.0,
+      "priority_score": 94.68,
+      "priority_tier": "Critical",
+      "recommended_action": "Personal retention outreach"
+    }
+  ]
+}

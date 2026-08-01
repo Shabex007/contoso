@@ -1,0 +1,5 @@
+priority_tier,customers,average_priority_score,average_churn_probability,average_customer_value_score,historical_revenue_usd,historical_profit_usd,customer_share_pct
+Critical,1289,82.23,0.61,79.52,15498430.36,8864573.63,8.85
+High,3048,66.66,0.54,69.24,24298277.98,13833896.73,20.94
+Medium,5877,49.8,0.51,50.33,22739300.58,12507900.98,40.37
+Low,4343,29.03,0.47,27.3,4732891.6,2454898.48,29.83

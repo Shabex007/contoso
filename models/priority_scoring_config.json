@@ -1,0 +1,8 @@
+{
+  "churn_weight": 0.4,
+  "value_weight": 0.4,
+  "profit_weight": 0.2,
+  "critical_threshold": 0.75,
+  "high_threshold": 0.6,
+  "medium_threshold": 0.4
+}
