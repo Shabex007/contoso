@@ -16,19 +16,19 @@ This project answers those questions through a transparent pipeline rather than 
 
 ## Project at a glance
 
-| Area | Result |
-|---|---:|
-| PostgreSQL tables | 6 |
-| Sales order lines | 199,873 |
-| Distinct orders | 83,130 |
-| Purchasing customers | 49,487 |
-| Transaction coverage | 2015-01-01 to 2024-04-20 |
-| Revenue, standardised to USD | $206.27M |
-| Profit, standardised to USD | $115.38M |
-| Eligible modelling customers | 14,557 |
-| Customer segments | 4 |
-| Final prioritised customers | 14,557 |
-| Critical-priority customers | 1,289 |
+| Area                         |                   Result |
+| ---------------------------- | -----------------------: |
+| PostgreSQL tables            |                        6 |
+| Sales order lines            |                  199,873 |
+| Distinct orders              |                   83,130 |
+| Purchasing customers         |                   49,487 |
+| Transaction coverage         | 2015-01-01 to 2024-04-20 |
+| Revenue, standardised to USD |                 $206.27M |
+| Profit, standardised to USD  |                 $115.38M |
+| Eligible modelling customers |                   14,557 |
+| Customer segments            |                        4 |
+| Final prioritised customers  |                   14,557 |
+| Critical-priority customers  |                    1,289 |
 
 ## Final architecture
 
@@ -55,14 +55,14 @@ The repository deliberately separates:
 
 The source is a PostgreSQL retail warehouse containing six tables:
 
-| Table | Grain and purpose |
-|---|---|
-| `sales` | One row per order line, keyed by `(orderkey, linenumber)` |
-| `customer` | Customer demographics and geographic attributes |
-| `product` | Products, brands, categories, cost and list price |
-| `store` | Physical stores and the online channel (`storekey = 999999`) |
-| `date` | Calendar dimension |
-| `currencyexchange` | Daily rates for AUD, CAD, EUR, GBP and USD |
+| Table              | Grain and purpose                                            |
+| ------------------ | ------------------------------------------------------------ |
+| `sales`            | One row per order line, keyed by `(orderkey, linenumber)`    |
+| `customer`         | Customer demographics and geographic attributes              |
+| `product`          | Products, brands, categories, cost and list price            |
+| `store`            | Physical stores and the online channel (`storekey = 999999`) |
+| `date`             | Calendar dimension                                           |
+| `currencyexchange` | Daily rates for AUD, CAD, EUR, GBP and USD                   |
 
 The Phase 1 audit confirmed zero tested foreign-key orphan records and zero invalid quantities, negative prices, invalid exchange rates, or delivery-before-order violations.
 
@@ -190,11 +190,11 @@ The SQL layer analyses:
 
 The project uses a snapshot design:
 
-| Window | Dates |
-|---|---|
-| Eligibility | 2022-10-21 to 2023-10-20 |
-| Historical features end | 2023-10-20 |
-| Outcome | 2023-10-21 to 2024-04-20 |
+| Window                  | Dates                    |
+| ----------------------- | ------------------------ |
+| Eligibility             | 2022-10-21 to 2023-10-20 |
+| Historical features end | 2023-10-20               |
+| Outcome                 | 2023-10-21 to 2024-04-20 |
 
 A customer is labelled `churned = 1` when they place no order during the six-month outcome window.
 
@@ -235,12 +235,12 @@ Although `k=2` had the strongest silhouette score, `k=4` was selected because it
 
 ### Final segments
 
-| Segment | Customers | Share | Interpretation |
-|---|---:|---:|---|
-| Champions | 4,965 | 34.11% | Highest value, frequency and breadth |
-| At Risk | 3,964 | 27.23% | Meaningful history but poor recency |
-| Promising | 3,597 | 24.71% | Recent activity with growth potential |
-| Low Engagement | 2,031 | 13.95% | Lowest frequency and monetary value |
+| Segment        | Customers |  Share | Interpretation                        |
+| -------------- | --------: | -----: | ------------------------------------- |
+| Champions      |     4,965 | 34.11% | Highest value, frequency and breadth  |
+| At Risk        |     3,964 | 27.23% | Meaningful history but poor recency   |
+| Promising      |     3,597 | 24.71% | Recent activity with growth potential |
+| Low Engagement |     2,031 | 13.95% | Lowest frequency and monetary value   |
 
 ![Segment sizes](reports/phase_4/figures/05_segment_sizes.png)
 
@@ -261,13 +261,13 @@ The model excludes identifiers, raw dates and all outcome-period fields. It uses
 
 ### Selected Logistic Regression result
 
-| Metric | Score |
-|---|---:|
-| ROC-AUC | 0.580 |
+| Metric            | Score |
+| ----------------- | ----: |
+| ROC-AUC           | 0.580 |
 | Balanced accuracy | 0.576 |
-| Precision | 0.924 |
-| Recall | 0.469 |
-| F1 | 0.623 |
+| Precision         | 0.924 |
+| Recall            | 0.469 |
+| F1                | 0.623 |
 
 ![Model comparison](reports/phase_5/figures/01_model_comparison.png)
 
@@ -298,12 +298,12 @@ Customer value combines historical revenue, frequency, average order value and c
 
 ### Priority tiers
 
-| Tier | Customers | Share |
-|---|---:|---:|
-| Critical | 1,289 | 8.85% |
-| High | 3,048 | 20.94% |
-| Medium | 5,877 | 40.37% |
-| Low | 4,343 | 29.83% |
+| Tier     | Customers |  Share |
+| -------- | --------: | -----: |
+| Critical |     1,289 |  8.85% |
+| High     |     3,048 | 20.94% |
+| Medium   |     5,877 | 40.37% |
+| Low      |     4,343 | 29.83% |
 
 ![Priority distribution](reports/phase_6/figures/01_priority_distribution.png)
 
@@ -480,41 +480,3 @@ The saved artifacts include:
 - Separating clustering from supervised objectives
 - Documenting a weak model honestly
 - Combining model output with transparent business rules
-
-# Resume-ready description
-
-**Contoso Customer Intelligence & Retention System** — Built an end-to-end data science pipeline over a PostgreSQL retail warehouse containing 199K+ sales lines. Engineered leakage-safe RFM, profitability, channel and behavioural features using SQL CTEs and window functions; performed analysis with NumPy, Pandas and visualisations; developed K-Means customer segmentation and class-weighted churn baselines using scikit-learn; and created explainable customer-priority scores, retention recommendations and a five-page Streamlit dashboard.
-
-# Interview talking points
-
-- Why is `sales` treated as an order-line table rather than an order table?
-- How were currencies converted before global revenue comparisons?
-- How did the snapshot design prevent leakage?
-- Why was a 12-month eligibility window used before a six-month outcome window?
-- Why was `k=4` selected when `k=2` had a higher silhouette score?
-- Why is 89% accuracy meaningless for this churn target?
-- Why was Logistic Regression retained over Random Forest?
-- Why does churn risk receive only 40% of the final priority score?
-- What is the difference between a prediction model and a decision-support rule?
-- What changes would be required before production deployment?
-
-# Limitations and future improvements
-
-- The Contoso data is synthetic and may not reflect real customer causality.
-- The churn target has limited predictive signal and severe class imbalance.
-- Campaign recommendations are rules, not estimated causal treatment effects.
-- No campaign response or marketing-cost table is available.
-- The project uses a single historical snapshot rather than rolling temporal backtests.
-
-Strong next improvements would include:
-
-1. Rolling-snapshot training and temporal cross-validation.
-2. Better customer-contact and campaign-response features.
-3. Calibrated probability models and lift-at-k evaluation.
-4. Uplift modelling to estimate who benefits from an intervention.
-5. MLflow or another model registry for production operations.
-6. Scheduled pipeline execution and dashboard refresh.
-
----
-
-This repository is designed so a reviewer can understand the full reasoning path—from relational data validation to business action—without needing to reverse-engineer a large production platform.
